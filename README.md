@@ -17,6 +17,13 @@
 
 ---
 
+## Product Demo (28s · Audio & Voiceover)
+
+- **[Watch `daynu-demo-16x9-en.mp4`](docs/media/daynu-demo-16x9-en.mp4)** (`1920×1080`, 30 fps, 3.16 MB, H.264/AAC) — narrated walkthrough covering the 4:00 AM logical day cut-off, photo-documented streaks, flexible weekly/monthly goals, and the privacy-first Android home widget, with custom felt-piano/guitar/cello music and subtle UI sound effects.
+- **[English Subtitles (`daynu-demo-16x9-en.srt`)](docs/media/daynu-demo-16x9-en.srt)**
+
+---
+
 ## Screenshots
 
 *All screenshots use synthetic demo data.*
