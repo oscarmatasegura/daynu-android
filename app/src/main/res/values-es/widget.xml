@@ -1,0 +1,11 @@
+<resources>
+    <string name="widget_loading_brand">Daynu</string>
+    <string name="widget_description">El sol y tus objetivos del día</string>
+    <string name="widget_mark">✓  Marcar como hecho</string>
+    <string name="widget_preview_goal">Salir a caminar</string>
+    <string name="widget_preview_date">dom 22 nov</string>
+    <string name="widget_mark_short">✓ Hecho</string>
+    <string name="widget_mark_goal">Marcar como hecho: %1$s</string>
+    <string name="widget_preview_streak">3 días de racha</string>
+    <string name="widget_preview_progress">2 de 4</string>
+</resources>

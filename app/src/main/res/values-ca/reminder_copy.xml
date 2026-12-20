@@ -1,0 +1,142 @@
+<resources>
+  <string-array name="reminder_copy_opening">
+    <item>Una jornada nova ☀️</item>
+    <item>Què et voldries proposar avui?</item>
+    <item />
+    <item>Avui comença aquí</item>
+    <item>Si tens una idea, la pots desar a Daynu.</item>
+    <item />
+    <item>Un bon començament</item>
+    <item>Ja pots preparar els objectius d’avui.</item>
+    <item />
+    <item>Una altra volta al sol</item>
+    <item>La llista d’avui és en blanc.</item>
+    <item />
+    <item>Una jornada per escriure</item>
+    <item>Hi ha res que vulguis fer o recordar?</item>
+    <item />
+    <item>Un horitzó nou</item>
+    <item>Dedica un moment a triar què vols fer avui.</item>
+    <item />
+    <item>Alguna cosa nova per fer</item>
+    <item>Per on voldries començar?</item>
+    <item />
+    <item>Ja és una nova jornada a Daynu</item>
+    <item>La propera llista pot començar amb una sola idea.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_kind">
+    <item>Un petit recordatori ☀️</item>
+    <item>Vols revisar les metes d’avui?</item>
+    <item>Com va «%1$s»?</item>
+    <item>Un moment per a tu</item>
+    <item>Encara tens alguna cosa pendent.</item>
+    <item>«%1$s» continua a la llista.</item>
+    <item>La teva jornada avança</item>
+    <item>Pots donar un cop d’ull als objectius.</item>
+    <item />
+    <item>Quan et vagi bé</item>
+    <item>Els pendents d’avui continuen a Daynu.</item>
+    <item />
+    <item>Un cop d’ull a la llista</item>
+    <item>Vols revisar com va la jornada?</item>
+    <item>Vols revisar «%1$s»?</item>
+    <item>Encara hi ha lloc a la jornada</item>
+    <item>Encara hi ha alguna cosa a la llista d’avui.</item>
+    <item />
+    <item>Una estona per als teus plans</item>
+    <item>Tens els objectius d’avui a mà.</item>
+    <item>«%1$s» encara és pendent.</item>
+    <item>Així va la jornada</item>
+    <item>A Daynu hi ha objectius que pots revisar.</item>
+    <item />
+    <item>Un recordatori breu</item>
+    <item>La llista continua disponible.</item>
+    <item>«%1$s» continua a la llista d’avui.</item>
+    <item>Com va tot?</item>
+    <item>Si et ve de gust, obre els objectius d’avui.</item>
+    <item />
+    <item>Els teus plans d’avui</item>
+    <item>Pots revisar què queda a Daynu.</item>
+    <item />
+    <item>Des de Daynu</item>
+    <item>Un avís discret sobre els pendents d’avui.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_playful">
+    <item>Ei, tu! 👀</item>
+    <item>La llista encara és per aquí.</item>
+    <item>«%1$s» encara és per aquí, per si el busques.</item>
+    <item>Una pregunta ràpida…</item>
+    <item>La llista i tu encara us parleu?</item>
+    <item />
+    <item>És només un toc</item>
+    <item>Dels de picar a la porta i sortir corrents.</item>
+    <item />
+    <item>Daynu treu el cap</item>
+    <item>La llista ha demanat cinc minuts de protagonisme.</item>
+    <item>«%1$s» ha demanat sortir al proper pla.</item>
+    <item>Encara som aquí ☀️</item>
+    <item>Els pendents continuen al repartiment d’avui.</item>
+    <item />
+    <item>Part de la jornada</item>
+    <item>La llista confirma que és tal com la vas deixar.</item>
+    <item />
+    <item>Un petit cameo</item>
+    <item>Els pendents volien sortir a la pantalla.</item>
+    <item>Avui, al repartiment: «%1$s».</item>
+    <item>Daynu informa</item>
+    <item>Encara hi ha alguna cosa a la llista. Fi del comunicat.</item>
+    <item />
+    <item>Una visita ràpida</item>
+    <item>La llista ha passat a saludar.</item>
+    <item />
+    <item>Un cop d’ull?</item>
+    <item>La llista encara és en escena.</item>
+    <item>«%1$s» continua al guió d’avui.</item>
+    <item>En altres notícies</item>
+    <item>Hi ha objectius que encara no han tancat el capítol.</item>
+    <item />
+    <item>Per aquí, tot igual</item>
+    <item>Els pendents no s’han mogut.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_wry">
+    <item>Notícia d’última hora</item>
+    <item>Els pendents han demanat una reunió per parlar dels pendents.</item>
+    <item />
+    <item>Tenim una situació</item>
+    <item>La llista redacta la seva autobiografia.</item>
+    <item>«%1$s» ja té material per al primer capítol.</item>
+    <item>Des del departament de llistes</item>
+    <item>Confirmem que la llista encara és una llista.</item>
+    <item />
+    <item>Bé, bé…</item>
+    <item>La llista ja es coneix de memòria el fons de pantalla.</item>
+    <item />
+    <item>El darrer butlletí solar</item>
+    <item>Els pendents han demanat despatx propi.</item>
+    <item>«%1$s» ja està triant despatx.</item>
+    <item>Parla el comitè</item>
+    <item>Els pendents han triat portaveu. Era aquest avís.</item>
+    <item />
+    <item>No vull assenyalar ningú…</item>
+    <item>Però la llista fa estona que mira l’horitzó.</item>
+    <item />
+    <item>S’obre la sessió</item>
+    <item>Hi ha pendents a l’ordre del dia. Aquí acaba l’ordre del dia.</item>
+    <item />
+    <item>Quin gir de guió</item>
+    <item>La llista es nega a revelar com acaba l’episodi.</item>
+    <item>Tornarem a veure «%1$s»? Properament.</item>
+    <item>Ens hem deixat alguna cosa? 👀</item>
+    <item>La llista no ha volgut fer declaracions.</item>
+    <item />
+    <item>Un comunicat oficial</item>
+    <item>Els pendents es reserven el dret de continuar pendents.</item>
+    <item />
+    <item>Premsa local</item>
+    <item>Daynu confirma que el sol no farà hores extres.</item>
+    <item />
+  </string-array>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="imported_archives">Arxius importats</string>
+    <string name="import_description">Obre un ZIP de Daynu en aquest espai com a arxiu separat de només lectura. Les dades actuals es conserven.</string>
+    <string name="import_choose">Tria una còpia ZIP</string>
+    <string name="import_failed">No s’ha pogut obrir o importar la còpia. Comprova l’arxiu, l’espai lliure i el compte actiu.</string>
+    <string name="import_entry">Arxiu %1$s</string>
+    <string name="import_counts">Dies %1$d · Objectius %2$d · Fotos %3$d</string>
+    <string name="import_highlight">Destacat de %1$s</string>
+    <string name="import_photo">Record importat</string>
+    <string name="import_confirm_title">Vols desar aquest ZIP com a arxiu separat?</string>
+    <string name="import_confirm">Desa l’arxiu</string>
+    <string name="export_transition">Exporta un ZIP de migració</string>
+</resources>

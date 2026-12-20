@@ -1,0 +1,142 @@
+<resources>
+  <string-array name="reminder_copy_opening">
+    <item>A new day ☀️</item>
+    <item>What would you like to do today?</item>
+    <item />
+    <item>Today starts here</item>
+    <item>If you have an idea, you can save it in Daynu.</item>
+    <item />
+    <item>A good start</item>
+    <item>You can set up your goals for today.</item>
+    <item />
+    <item>Another trip around the sun</item>
+    <item>Your list for today is blank.</item>
+    <item />
+    <item>A day to write</item>
+    <item>Is there something you’d like to do or remember?</item>
+    <item />
+    <item>A new horizon</item>
+    <item>Take a moment to decide what you’d like to do today.</item>
+    <item />
+    <item>Something new to do</item>
+    <item>What would you like to start with?</item>
+    <item />
+    <item>It’s a new day in Daynu</item>
+    <item>Your next list can start with one idea.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_kind">
+    <item>A little reminder ☀️</item>
+    <item>Would you like to review today’s goals?</item>
+    <item>How is “%1$s” going?</item>
+    <item>A moment for yourself</item>
+    <item>There’s still something pending.</item>
+    <item>“%1$s” is still on your list.</item>
+    <item>Your day is moving along</item>
+    <item>You can take a look at your goals.</item>
+    <item />
+    <item>Whenever it suits you</item>
+    <item>Today’s pending goals are still in Daynu.</item>
+    <item />
+    <item>A look at your list</item>
+    <item>Would you like to see how the day is going?</item>
+    <item>Want to review “%1$s”?</item>
+    <item>There’s room in the day</item>
+    <item>There’s still something on today’s list.</item>
+    <item />
+    <item>Time for your plans</item>
+    <item>Today’s goals are close at hand.</item>
+    <item>“%1$s” is still pending.</item>
+    <item>Here’s how your day is going</item>
+    <item>Daynu has goals you can review.</item>
+    <item />
+    <item>A quick reminder</item>
+    <item>Your list is still available.</item>
+    <item>“%1$s” is still on today’s list.</item>
+    <item>How’s it going?</item>
+    <item>Take a look at today’s goals whenever you like.</item>
+    <item />
+    <item>Your plans for today</item>
+    <item>See what’s left in Daynu.</item>
+    <item />
+    <item>From Daynu</item>
+    <item>A quiet reminder about your pending goals.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_playful">
+    <item>Hey, you! 👀</item>
+    <item>Your list is still around.</item>
+    <item>“%1$s” is still here, in case you’re looking for it.</item>
+    <item>A quick question…</item>
+    <item>Are you and your list still talking?</item>
+    <item />
+    <item>Just a nudge</item>
+    <item>The knock-and-run kind.</item>
+    <item />
+    <item>Daynu drops by</item>
+    <item>Your list asked for five minutes in the spotlight.</item>
+    <item>“%1$s” asked to be in the next shot.</item>
+    <item>Still here ☀️</item>
+    <item>Your pending goals are still in today’s cast.</item>
+    <item />
+    <item>Part of the day</item>
+    <item>Your list confirms it’s just as you left it.</item>
+    <item />
+    <item>A little cameo</item>
+    <item>Your pending goals wanted some screen time.</item>
+    <item>In today’s cast: “%1$s.”</item>
+    <item>Daynu reports</item>
+    <item>There’s still something on your list. End of statement.</item>
+    <item />
+    <item>A quick visit</item>
+    <item>Your list stopped by to say hello.</item>
+    <item />
+    <item>Care for a look?</item>
+    <item>Your list is still on stage.</item>
+    <item>“%1$s” is still in today’s script.</item>
+    <item>In other news</item>
+    <item>Some goals haven’t wrapped up their chapter yet.</item>
+    <item />
+    <item>All the same here</item>
+    <item>Nothing on your list has moved.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_wry">
+    <item>Breaking news</item>
+    <item>The pending goals called a meeting to discuss the pending goals.</item>
+    <item />
+    <item>We have a situation</item>
+    <item>The list is writing its autobiography.</item>
+    <item>“%1$s” already has material for chapter one.</item>
+    <item>From the list department</item>
+    <item>We can confirm the list is still a list.</item>
+    <item />
+    <item>Well, well…</item>
+    <item>The list has memorized your wallpaper.</item>
+    <item />
+    <item>The latest solar bulletin</item>
+    <item>Your pending goals asked for an office.</item>
+    <item>“%1$s” is already picking out an office.</item>
+    <item>The committee speaks</item>
+    <item>Your pending goals chose a spokesperson. It’s this notification.</item>
+    <item />
+    <item>I won’t name names…</item>
+    <item>But your list has been gazing at the horizon for a while.</item>
+    <item />
+    <item>The meeting is open</item>
+    <item>Pending goals are on the agenda. That’s the whole agenda.</item>
+    <item />
+    <item>What a plot twist</item>
+    <item>The list refuses to reveal how the episode ends.</item>
+    <item>Will “%1$s” return? Coming soon.</item>
+    <item>Did we forget something? 👀</item>
+    <item>The list declined to comment.</item>
+    <item />
+    <item>An official statement</item>
+    <item>Pending goals reserve the right to remain pending.</item>
+    <item />
+    <item>Local news</item>
+    <item>Daynu confirms the sun won’t be working overtime.</item>
+    <item />
+  </string-array>
+</resources>

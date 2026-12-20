@@ -1,0 +1,13 @@
+<resources>
+    <string name="imported_archives">Imported archives</string>
+    <string name="import_description">Open a Daynu ZIP in this space as a separate read-only archive. Your current data stays in place.</string>
+    <string name="import_choose">Choose a ZIP backup</string>
+    <string name="import_failed">Could not open or import this backup. Check the file, available space and active account.</string>
+    <string name="import_entry">Archive %1$s</string>
+    <string name="import_counts">Days %1$d · Goals %2$d · Photos %3$d</string>
+    <string name="import_highlight">Highlight for %1$s</string>
+    <string name="import_photo">Imported memory</string>
+    <string name="import_confirm_title">Keep this ZIP as a separate archive?</string>
+    <string name="import_confirm">Keep archive</string>
+    <string name="export_transition">Export a migration ZIP</string>
+</resources>

@@ -1,0 +1,24 @@
+<resources>
+    <string name="social_activity">Activitat</string>
+    <string name="social_activity_new">Activitat nova</string>
+    <string name="social_activity_back">‹  Activitat</string>
+    <string name="social_activity_back_to_social">‹  Social</string>
+    <string name="social_activity_post">Publicació</string>
+    <string name="social_activity_request">%1$s t’ha enviat una sol·licitud d’amistat</string>
+    <string name="social_activity_accepted">%1$s ha acceptat la teva sol·licitud d’amistat</string>
+    <string name="social_activity_cheer">%1$s ha celebrat el teu assoliment</string>
+    <string name="social_activity_comment">%1$s ha comentat el teu assoliment</string>
+    <string name="social_activity_comment_reply">%1$s ha respost al teu comentari</string>
+    <string name="social_activity_shared_goal_update">%1$s ha actualitzat una meta conjunta</string>
+    <string name="social_activity_shared_goal_completed">%1$s ha completat una meta conjunta amb tu</string>
+    <string name="social_activity_unread">Nova</string>
+    <string name="social_activity_mark_read">Marca com a llegida</string>
+    <string name="social_activity_mark_all">Marca-ho tot com a llegit</string>
+    <string name="social_activity_empty">Encara no hi ha activitat del teu cercle.</string>
+    <string name="social_activity_unavailable">L’activitat no està disponible ara mateix.</string>
+    <string name="social_activity_source_unavailable">Aquesta publicació ja no està disponible.</string>
+    <string name="social_activity_more">Mostra l’activitat anterior</string>
+    <string name="social_activity_loading">S’està carregant l’activitat…</string>
+    <string name="social_activity_error">No s’ha pogut carregar l’activitat.</string>
+    <string name="social_activity_refresh">Actualitza</string>
+</resources>

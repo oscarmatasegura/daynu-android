@@ -1,0 +1,30 @@
+name: Web
+
+on:
+  push:
+    branches: ['main']
+    paths: ['site/**', 'scripts/test-site.mjs', '.github/workflows/web.yml']
+  pull_request:
+    paths: ['site/**', 'scripts/test-site.mjs', '.github/workflows/web.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Verify static site locally
+        run: |
+          node --check site/app.js
+          node --check scripts/test-site.mjs
+          npx --yes wrangler@4.171.0 pages dev site --port 8794 --ip 127.0.0.1 --compatibility-date 2026-12-01 > /tmp/daynu-web.log 2>&1 &
+          trap 'cat /tmp/daynu-web.log' EXIT
+          curl --retry 30 --retry-connrefused --retry-delay 2 --fail --silent --output /dev/null http://127.0.0.1:8794/
+          node scripts/test-site.mjs http://127.0.0.1:8794

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitación — Daynu</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#171720">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Daynu">
+        <span><span class="brand-day">day</span><span class="brand-nu">nu</span></span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button class="lang-btn" type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-lang="ca" aria-pressed="false">CA</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container">
+      <section class="doc-card" style="text-align: center;">
+        <h1 data-i18n="invite_title">Invitación de amistad en Daynu</h1>
+        <p class="doc-meta" data-i18n="invite_subtitle">Alguien quiere conectar contigo en Daynu para compartir logros y metas conjuntas.</p>
+
+        <div id="invite-valid" hidden>
+          <p class="section-tag" data-i18n="invite_code_label" style="margin-bottom: 10px;">Código de invitación</p>
+          <div class="code-box" id="invite-code"></div>
+          <div class="hero-actions" style="justify-content: center; margin-top: 24px;">
+            <a id="invite-open" class="btn-primary" href="/" data-i18n="invite_open_app">Abrir en Daynu</a>
+            <button id="invite-copy" class="btn-secondary" type="button" data-i18n="invite_copy">Copiar código</button>
+          </div>
+          <p class="doc-meta" data-i18n="invite_help" style="margin-top: 16px;">
+            Si ya tienes Daynu instalada, pulsa «Abrir en Daynu» o pega el código en Social → Amistades → Tengo un código.
+          </p>
+        </div>
+
+        <div id="invite-missing">
+          <p data-i18n="invite_missing" style="color: var(--muted); margin: 20px 0;">Abre el enlace que te envió tu amistad o introduce el código en Daynu.</p>
+          <a class="btn-secondary" href="/">Daynu</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

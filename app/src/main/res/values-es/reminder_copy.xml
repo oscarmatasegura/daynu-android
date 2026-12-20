@@ -1,0 +1,142 @@
+<resources>
+  <string-array name="reminder_copy_opening">
+    <item>Un día nuevo ☀️</item>
+    <item>¿Qué te gustaría proponerte hoy?</item>
+    <item />
+    <item>Hoy empieza aquí</item>
+    <item>Si tienes algo en mente, puedes guardarlo en Daynu.</item>
+    <item />
+    <item>Buenos comienzos</item>
+    <item>Ya puedes preparar tus objetivos de hoy.</item>
+    <item />
+    <item>Otra vuelta al sol</item>
+    <item>Tu lista de hoy está en blanco.</item>
+    <item />
+    <item>Hoy por escribir</item>
+    <item>¿Hay algo que te apetezca hacer o recordar?</item>
+    <item />
+    <item>Un nuevo horizonte</item>
+    <item>Dedica un momento a elegir qué quieres hacer hoy.</item>
+    <item />
+    <item>Algo nuevo por hacer</item>
+    <item>¿Con qué te gustaría empezar?</item>
+    <item />
+    <item>Ya es un nuevo día en Daynu</item>
+    <item>Tu próxima lista puede empezar con una sola idea.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_kind">
+    <item>Un pequeño recordatorio ☀️</item>
+    <item>¿Quieres revisar tus metas de hoy?</item>
+    <item>¿Cómo va «%1$s»?</item>
+    <item>Un momento para ti</item>
+    <item>Todavía tienes algo pendiente.</item>
+    <item>«%1$s» sigue en tu lista.</item>
+    <item>Tu día sigue avanzando</item>
+    <item>Puedes echar un vistazo a tus objetivos.</item>
+    <item />
+    <item>Cuando te venga bien</item>
+    <item>Tus pendientes de hoy siguen en Daynu.</item>
+    <item />
+    <item>Un vistazo a tu lista</item>
+    <item>¿Te apetece revisar cómo va el día?</item>
+    <item>¿Quieres revisar «%1$s»?</item>
+    <item>Le queda espacio al día</item>
+    <item>Aún hay algo en tu lista de hoy.</item>
+    <item />
+    <item>Un rato para tus planes</item>
+    <item>Tus objetivos de hoy están a mano.</item>
+    <item>«%1$s» todavía aparece como pendiente.</item>
+    <item>Así va tu día</item>
+    <item>Daynu tiene objetivos que puedes revisar.</item>
+    <item />
+    <item>Un recordatorio breve</item>
+    <item>Tu lista sigue disponible.</item>
+    <item>«%1$s» sigue en la lista de hoy.</item>
+    <item>¿Cómo va todo?</item>
+    <item>Si te apetece, abre tus objetivos de hoy.</item>
+    <item />
+    <item>Tus planes de hoy</item>
+    <item>Puedes revisar lo que queda en Daynu.</item>
+    <item />
+    <item>Desde Daynu</item>
+    <item>Un aviso discreto para tus pendientes de hoy.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_playful">
+    <item>¡Ey, tú! 👀</item>
+    <item>Tu lista sigue por aquí.</item>
+    <item>«%1$s» sigue por aquí, por si le buscas.</item>
+    <item>Una pregunta rápida…</item>
+    <item>¿Tu lista y tú seguís hablando?</item>
+    <item />
+    <item>Esto es un toque</item>
+    <item>Pero de los de llamar a la puerta y salir corriendo.</item>
+    <item />
+    <item>Daynu se asoma</item>
+    <item>Tu lista ha pedido cinco minutos de protagonismo.</item>
+    <item>«%1$s» ha pedido salir en el próximo plano.</item>
+    <item>Seguimos aquí ☀️</item>
+    <item>Tus pendientes siguen en el reparto de hoy.</item>
+    <item />
+    <item>Parte del día</item>
+    <item>Tu lista confirma que está como la dejaste.</item>
+    <item />
+    <item>Un pequeño cameo</item>
+    <item>Tus pendientes querían salir en la pantalla.</item>
+    <item>Hoy, en el reparto: «%1$s».</item>
+    <item>Daynu informa</item>
+    <item>Sigue habiendo algo en tu lista. Fin del comunicado.</item>
+    <item />
+    <item>Una visita rápida</item>
+    <item>Tu lista se ha pasado a saludar.</item>
+    <item />
+    <item>¿Una ojeada?</item>
+    <item>Tu lista sigue en escena.</item>
+    <item>«%1$s» sigue en el guion de hoy.</item>
+    <item>En otras noticias</item>
+    <item>Hay objetivos que todavía no han cerrado su capítulo.</item>
+    <item />
+    <item>Por aquí todo igual</item>
+    <item>Los pendientes no han cambiado de sitio.</item>
+    <item />
+  </string-array>
+  <string-array name="reminder_copy_wry">
+    <item>Actualización de última hora</item>
+    <item>Los pendientes han solicitado una reunión para hablar de los pendientes.</item>
+    <item />
+    <item>Tenemos una situación</item>
+    <item>La lista está redactando su autobiografía.</item>
+    <item>«%1$s» ya tiene material para el primer capítulo.</item>
+    <item>Desde el departamento de listas</item>
+    <item>Confirmamos que la lista sigue siendo una lista.</item>
+    <item />
+    <item>Bueno, bueno…</item>
+    <item>La lista ya conoce de memoria el fondo de pantalla.</item>
+    <item />
+    <item>Último parte del sol</item>
+    <item>Tus pendientes han pedido despacho propio.</item>
+    <item>«%1$s» ya está eligiendo despacho.</item>
+    <item>Al habla el comité</item>
+    <item>Tus pendientes han elegido portavoz. Era este aviso.</item>
+    <item />
+    <item>No quiero señalar a nadie…</item>
+    <item>Pero la lista lleva un rato mirando al horizonte.</item>
+    <item />
+    <item>Se abre la sesión</item>
+    <item>Hay pendientes en el orden del día. Ahí acaba el orden del día.</item>
+    <item />
+    <item>Qué giro de guion</item>
+    <item>La lista se niega a revelar cómo acaba el episodio.</item>
+    <item>¿Volveremos a ver «%1$s»? Próximamente.</item>
+    <item>¿Nos hemos olvidado de algo? 👀</item>
+    <item>La lista no ha querido hacer declaraciones.</item>
+    <item />
+    <item>Un comunicado oficial</item>
+    <item>Los pendientes se reservan el derecho a seguir pendientes.</item>
+    <item />
+    <item>Prensa local</item>
+    <item>Daynu confirma que el sol no hará horas extra.</item>
+    <item />
+  </string-array>
+</resources>

@@ -1,0 +1,40 @@
+<resources>
+    <string name="nav_today">Avui</string>
+    <string name="nav_goals">Metes</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_social">Social</string>
+    <string name="goals_icon_pending_desc">Metes pendents: %1$s</string>
+    <string name="goals_icon_none_desc">Sense metes pendents</string>
+    <string name="goals_icon_weekly">setmanals</string>
+    <string name="goals_icon_monthly">mensuals</string>
+    <string name="goals_icon_shared">conjuntes</string>
+    <string name="today_prompt">Què t’agradaria fer avui?</string>
+    <string name="today_documented">Avui documentat</string>
+    <string name="streak_yesterday">Ratxa fins ahir</string>
+    <string name="today_until">Fins a les %1$s</string>
+    <string name="today_local_end"> · %1$s aquí</string>
+    <string name="today_locked">El rellotge indica una jornada tancada. Revisa la data del telèfon o corregeix l’historial.</string>
+    <string name="today_add">+   Afegeix alguna cosa</string>
+    <string name="today_cancelled">%1$s · cancel·lat</string>
+    <string name="today_save_memory_goal">Desa un record de %1$s</string>
+    <string name="today_publish">✦ Publica l’assoliment</string>
+    <string name="today_document_streak">Documenta un assoliment per a la ratxa</string>
+    <string name="today_save_memory">Desa un record</string>
+    <string name="not_now">Ara no</string>
+    <string name="today_reminder_intro">Vols que Daynu et doni un cop de mà?</string>
+    <string name="today_reminder_tone">Tria quan rebre avisos i amb quin to.</string>
+    <string name="today_reminder_config">Configura els avisos</string>
+    <string name="today_widget_intro">El teu sol a la pantalla d’inici</string>
+    <string name="today_widget_help">Mantén premuda la pantalla d’inici, obre Ginys i tria Daynu.</string>
+    <string name="today_widget_add">Afegeix el giny</string>
+    <string name="got_it">Entesos</string>
+    <string name="today_progress">%1$d de %2$d</string>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d dia de ratxa</item>
+        <item quantity="other">%1$d dies de ratxa</item>
+    </plurals>
+    <plurals name="goal_memories">
+        <item quantity="one">%1$d record de %2$s</item>
+        <item quantity="other">%1$d records de %2$s</item>
+    </plurals>
+</resources>

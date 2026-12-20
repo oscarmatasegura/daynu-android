@@ -1,0 +1,40 @@
+<resources>
+    <string name="nav_today">Today</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_social">Social</string>
+    <string name="goals_icon_pending_desc">Pending goals: %1$s</string>
+    <string name="goals_icon_none_desc">No pending goals</string>
+    <string name="goals_icon_weekly">weekly</string>
+    <string name="goals_icon_monthly">monthly</string>
+    <string name="goals_icon_shared">shared</string>
+    <string name="today_prompt">What would you like to do today?</string>
+    <string name="today_documented">Today documented</string>
+    <string name="streak_yesterday">Streak through yesterday</string>
+    <string name="today_until">Until %1$s</string>
+    <string name="today_local_end"> · %1$s here</string>
+    <string name="today_locked">The clock points to a closed day. Check your phone’s date or correct your history.</string>
+    <string name="today_add">+   Add something</string>
+    <string name="today_cancelled">%1$s · cancelled</string>
+    <string name="today_save_memory_goal">Save a memory for %1$s</string>
+    <string name="today_publish">✦ Share achievement</string>
+    <string name="today_document_streak">Document an achievement for your streak</string>
+    <string name="today_save_memory">Save a memory</string>
+    <string name="not_now">Not now</string>
+    <string name="today_reminder_intro">Would you like a hand from Daynu?</string>
+    <string name="today_reminder_tone">Choose when to get reminders and what tone to use.</string>
+    <string name="today_reminder_config">Set up reminders</string>
+    <string name="today_widget_intro">Your sun on the home screen</string>
+    <string name="today_widget_help">Touch and hold the home screen, open Widgets, and choose Daynu.</string>
+    <string name="today_widget_add">Add widget</string>
+    <string name="got_it">Got it</string>
+    <string name="today_progress">%1$d of %2$d</string>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d day streak</item>
+        <item quantity="other">%1$d-day streak</item>
+    </plurals>
+    <plurals name="goal_memories">
+        <item quantity="one">%1$d memory for %2$s</item>
+        <item quantity="other">%1$d memories for %2$s</item>
+    </plurals>
+</resources>

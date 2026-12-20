@@ -1,0 +1,34 @@
+<resources>
+    <string name="auth_welcome">Et donem la benvinguda a Daynu</string>
+    <string name="auth_register_title">Crea el teu compte</string>
+    <string name="auth_verify_title">Verifica el correu</string>
+    <string name="auth_recovery_title">Recupera la contrasenya</string>
+    <string name="auth_registration_hint">Si el registre de %1$s està disponible, rebràs un codi.</string>
+    <string name="auth_verify">Verifica el correu</string>
+    <string name="auth_resend">Torna a enviar el codi</string>
+    <string name="auth_tagline">El teu dia. El teu espai. El teu cercle.</string>
+    <string name="auth_google">Continua amb Google</string>
+    <string name="auth_or_email">o amb el teu correu</string>
+    <string name="auth_password">Contrasenya</string>
+    <string name="auth_min_password">Fes servir almenys 8 caràcters.</string>
+    <string name="auth_confirm_password">Confirma la contrasenya</string>
+    <string name="auth_forgot">Has oblidat la contrasenya?</string>
+    <string name="auth_create">Crea el compte</string>
+    <string name="auth_login">Inicia la sessió</string>
+    <string name="auth_register_action">No tens compte? Registra’t</string>
+    <string name="auth_back_login">Torna a iniciar la sessió</string>
+    <string name="auth_offline">Continua sense compte</string>
+    <string name="auth_delivery">Enviarem un codi a %1$s.</string>
+    <string name="auth_send">Envia el codi</string>
+    <string name="auth_recovery_hint">Si hi ha un compte per a %1$s, rebrà un codi.</string>
+    <string name="auth_new_password">Contrasenya nova</string>
+    <string name="auth_save_password">Desa la contrasenya</string>
+    <string name="auth_another_code">Envia un altre codi</string>
+    <string name="auth_email">Correu electrònic</string>
+    <string name="auth_hide">Amaga</string>
+    <string name="auth_show">Mostra</string>
+    <string name="auth_code">Codi de sis dígits</string>
+    <string name="auth_google_unconfigured">L’accés amb Google no està disponible en aquesta versió.</string>
+    <string name="auth_google_error">No s’ha pogut obrir l’accés amb Google. Comprova els comptes i torna-ho a provar.</string>
+    <string name="auth_google_invalid">Google no ha retornat cap credencial vàlida.</string>
+</resources>

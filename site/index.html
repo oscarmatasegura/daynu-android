@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daynu — Tu día, a tu ritmo. Every day, something nu.</title>
+  <meta name="description" content="Objetivos diarios, recuerdos con foto, widget nativo y metas conjuntas con amigos cercanos. Gratis, privada y sin anuncios para Android.">
+  <link rel="canonical" href="https://daynu.app/">
+  <meta name="theme-color" content="#171720">
+  <!-- Open Graph & Social Preview (WhatsApp, Instagram, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daynu.app/">
+  <meta property="og:site_name" content="Daynu">
+  <meta property="og:title" content="Daynu — Tu día, a tu ritmo.">
+  <meta property="og:description" content="Objetivos, recuerdos con foto y metas con amigos cercanos. Gratis, privada y sin anuncios para Android.">
+  <meta property="og:image" content="https://daynu.app/img/og-daynu.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daynu — Tu día, a tu ritmo.">
+  <meta name="twitter:description" content="Objetivos, recuerdos con foto y metas con amigos cercanos. Gratis, privada y sin anuncios para Android.">
+  <meta name="twitter:image" content="https://daynu.app/img/og-daynu.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=4">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Daynu">
+        <span class="brand-day">day</span><span class="brand-nu">nu</span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#widget" data-i18n="nav_widget">Widget</a>
+        <a href="#screens" data-i18n="nav_app">La app</a>
+        <a href="#privacy" data-i18n="nav_privacy">Privacidad</a>
+        <a href="#faq" data-i18n="nav_faq">Preguntas</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button class="lang-btn" type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-lang="ca" aria-pressed="false">CA</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <svg class="hero-sun-mark" viewBox="0 0 96 64" aria-hidden="true">
+            <defs><clipPath id="hero-clip"><path d="M0,0H96V49Q68,56 48,49Q20,42 0,49Z"/></clipPath></defs>
+            <g clip-path="url(#hero-clip)">
+              <circle cx="48" cy="28" r="18" fill="#FFD447"/>
+              <path d="M48,5v-3 M26,14l-3,-2 M70,14l3,-2 M20,29h-4 M76,29h4" stroke="#B4A0FF" stroke-width="2.6" stroke-linecap="round"/>
+            </g>
+            <path d="M7,49Q27,42 48,49T89,49" fill="none" stroke="#B4A0FF" stroke-width="3.4" stroke-linecap="round"/>
+          </svg>
+          <h1 data-i18n="hero_title">Tu día, a tu ritmo.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Objetivos, recuerdos con foto y metas con amigos cercanos. Gratis, privada y sin anuncios.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/download/" data-beta-cta data-i18n="cta_beta">Únete a la beta en Android</a>
+            <a class="btn-secondary" href="#screens" data-i18n="cta_see">Ver la app</a>
+          </div>
+          <p class="hero-note" data-i18n="hero_note">Android nativo · Funciona sin cuenta · Próximamente en Google Play</p>
+        </div>
+
+        <div class="real-phone">
+          <img src="/img/screen-today.png" width="640" height="1163" alt="Captura real de la pantalla Hoy en Daynu para Android">
+        </div>
+      </div>
+    </section>
+
+    <section id="widget" class="section band-alt">
+      <div class="container widget-grid">
+        <div class="widget-stage">
+          <div class="widget-tabs" role="group" aria-label="Estados del widget">
+            <button type="button" class="widget-tab" data-img="/img/widget-visible.png?v=4" aria-pressed="true" data-i18n="widget_tab_visible">Títulos visibles</button>
+            <button type="button" class="widget-tab" data-img="/img/widget-private.png?v=4" aria-pressed="false" data-i18n="widget_tab_private">Modo privado</button>
+            <button type="button" class="widget-tab" data-img="/img/widget-complete.png?v=4" aria-pressed="false" data-i18n="widget_tab_complete">Día completado</button>
+          </div>
+          <img id="real-widget-img" class="widget-shot" src="/img/widget-visible.png?v=4" width="632" height="517" alt="Captura real del widget nativo de Daynu en Android">
+        </div>
+
+        <div>
+          <p class="section-tag" data-i18n="widget_tag">Widget real en tu escritorio</p>
+          <h2 data-i18n="widget_title">Tu sol y tus pendientes siempre a la vista</h2>
+          <p class="section-sub" data-i18n="widget_lead">Marca objetivos desde la pantalla de inicio o activa el modo privado para ocultar los títulos con un toque.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="section band-dark">
+      <div class="container">
+        <p class="section-tag" data-i18n="screens_tag">Capturas reales de Daynu</p>
+        <h2 data-i18n="screens_title">Calma, recuerdos y metas que de verdad importan</h2>
+
+        <div class="screens-grid">
+          <article class="screen-card">
+            <div class="real-phone sm">
+              <img src="/img/screen-goals.png" width="640" height="1163" loading="lazy" alt="Captura real de Metas semanales, mensuales y conjuntas en Daynu">
+            </div>
+            <div>
+              <h3 data-i18n="sc_3_t">Metas con anillos vivos</h3>
+              <p data-i18n="sc_3_p">Organiza metas semanales, mensuales y conjuntas con contadores claros y anillos que muestran lo pendiente.</p>
+            </div>
+          </article>
+
+          <article class="screen-card">
+            <div class="real-phone sm">
+              <img src="/img/screen-history.png" width="640" height="1163" loading="lazy" alt="Captura real de Mi historia y recuerdos con foto en Daynu">
+            </div>
+            <div>
+              <h3 data-i18n="sc_1_t">Recuerdos con foto y racha real</h3>
+              <p data-i18n="sc_1_p">Documenta tus logros con una foto y una frase. Tu racha respeta tu hora de corte (ej. 04:00) y los días de descanso.</p>
+            </div>
+          </article>
+
+          <article class="screen-card">
+            <div class="real-phone sm">
+              <img src="/img/screen-avatar.png" width="640" height="1163" loading="lazy" alt="Captura real del editor de Nu Avatar en Daynu">
+            </div>
+            <div>
+              <h3 data-i18n="sc_2_t">Nu Avatar y círculo privado</h3>
+              <p data-i18n="sc_2_p">Personaliza tu avatar y comparte logros o metas conjuntas solo con amistades aceptadas, sin feed público.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section band-alt">
+      <div class="container">
+        <p class="section-tag" data-i18n="trust_tag">Privacidad por diseño</p>
+        <h2 data-i18n="trust_title">Tus datos son tuyos, no un producto</h2>
+        <div class="trust-grid">
+          <div class="trust-card">
+            <h3 data-i18n="trust_1_t">100 % Offline-first</h3>
+            <p data-i18n="trust_1_p">Usa Daynu sin crear cuenta. Tus objetivos, fotos y notas se guardan primero en tu móvil.</p>
+          </div>
+          <div class="trust-card">
+            <h3 data-i18n="trust_2_t">Sin anuncios ni trackers</h3>
+            <p data-i18n="trust_2_p">Cero publicidad, cero venta de datos y cero métricas públicas de popularidad.</p>
+          </div>
+          <div class="trust-card">
+            <h3 data-i18n="trust_3_t">Nube privada opcional</h3>
+            <p data-i18n="trust_3_p">Si inicias sesión, sincroniza tus datos de forma privada entre dispositivos o exporta copias ZIP.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section band-dark">
+      <div class="container">
+        <p class="section-tag" data-i18n="faq_tag">Preguntas frecuentes</p>
+        <h2 data-i18n="faq_title">Lo que te estás preguntando</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq_1_q">¿Es gratis Daynu?</summary>
+            <p data-i18n="faq_1_a">Sí, Daynu es gratuita y sin anuncios. Todas las funciones personales y sociales están disponibles sin muros de pago.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_2_q">¿Habrá versión para iOS / iPhone?</summary>
+            <p data-i18n="faq_2_a">Por ahora Daynu es exclusiva de Android nativo para cuidar al máximo los widgets, el rendimiento y la privacidad.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_3_q">¿Tengo que crear cuenta? ¿Qué pasa con mis fotos?</summary>
+            <p data-i18n="faq_3_a">No hace falta cuenta para usar Daynu. Tus fotos personales se quedan en tu dispositivo; si activas la sincronización en la nube o compartes un logro, solo tú (o las amistades que elijas) podéis verlo.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_4_q">¿Cómo funciona la hora de corte personalizada?</summary>
+            <p data-i18n="faq_4_a">Si trasnochas o trabajas a turnos, puedes elegir a qué hora empieza tu día (por ejemplo, a las 04:00). Así las 02:30 siguen contando como hoy.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_5_q">¿Quién está detrás de Daynu?</summary>
+            <p data-i18n="faq_5_a">Daynu está hecha de forma independiente por un estudiante y desarrollador Android bajo el sello Something Nu, diseñada para usarla cada día en la vida real.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <h2 data-i18n="cta_title">Ayúdanos a probar Daynu antes de Google Play</h2>
+          <p data-i18n="cta_body">Buscamos testers en Android para la prueba cerrada de 14 días. Únete gratis y empieza a usarla hoy.</p>
+          <div class="hero-actions" style="justify-content: center; margin-bottom: 0;">
+            <a class="btn-primary" href="/download/" data-beta-cta data-i18n="cta_beta">Únete a la beta en Android</a>
+            <a class="btn-secondary" href="/support/" data-i18n="cta_contact">Escribir a soporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Daynu · Something Nu · Every day, something nu.</span>
+      <div class="footer-links">
+        <a href="/privacy/" data-i18n="footer_privacy">Privacidad</a>
+        <a href="/delete-account/" data-i18n="footer_delete">Eliminar cuenta</a>
+        <a href="/terms/" data-i18n="footer_terms">Condiciones</a>
+        <a href="/support/" data-i18n="footer_support">Soporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js?v=4"></script>
+</body>
+</html>

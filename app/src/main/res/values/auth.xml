@@ -1,0 +1,34 @@
+<resources>
+    <string name="auth_welcome">Welcome to Daynu</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_verify_title">Verify your email</string>
+    <string name="auth_recovery_title">Recover your password</string>
+    <string name="auth_registration_hint">If registration is available for %1$s, you’ll receive a code.</string>
+    <string name="auth_verify">Verify email</string>
+    <string name="auth_resend">Resend code</string>
+    <string name="auth_tagline">Your day. Your space. Your circle.</string>
+    <string name="auth_google">Continue with Google</string>
+    <string name="auth_or_email">or use your email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_min_password">Use at least 8 characters.</string>
+    <string name="auth_confirm_password">Confirm your password</string>
+    <string name="auth_forgot">Forgot your password?</string>
+    <string name="auth_create">Create account</string>
+    <string name="auth_login">Sign in</string>
+    <string name="auth_register_action">No account? Sign up</string>
+    <string name="auth_back_login">Back to sign in</string>
+    <string name="auth_offline">Continue without an account</string>
+    <string name="auth_delivery">We’ll send a code to %1$s.</string>
+    <string name="auth_send">Send code</string>
+    <string name="auth_recovery_hint">If there’s an account for %1$s, it will receive a code.</string>
+    <string name="auth_new_password">New password</string>
+    <string name="auth_save_password">Save password</string>
+    <string name="auth_another_code">Send another code</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_hide">Hide</string>
+    <string name="auth_show">Show</string>
+    <string name="auth_code">Six-digit code</string>
+    <string name="auth_google_unconfigured">Google sign-in is unavailable in this build.</string>
+    <string name="auth_google_error">Could not open Google sign-in. Check your accounts and try again.</string>
+    <string name="auth_google_invalid">Google did not return a valid credential.</string>
+</resources>

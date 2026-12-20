@@ -1,0 +1,24 @@
+<resources>
+    <string name="social_activity">Actividad</string>
+    <string name="social_activity_new">Actividad nueva</string>
+    <string name="social_activity_back">‹  Actividad</string>
+    <string name="social_activity_back_to_social">‹  Social</string>
+    <string name="social_activity_post">Publicación</string>
+    <string name="social_activity_request">%1$s te envió una solicitud de amistad</string>
+    <string name="social_activity_accepted">%1$s aceptó tu solicitud de amistad</string>
+    <string name="social_activity_cheer">%1$s celebró tu logro</string>
+    <string name="social_activity_comment">%1$s comentó tu logro</string>
+    <string name="social_activity_comment_reply">%1$s respondió a tu comentario</string>
+    <string name="social_activity_shared_goal_update">%1$s actualizó una meta conjunta</string>
+    <string name="social_activity_shared_goal_completed">%1$s completó una meta conjunta contigo</string>
+    <string name="social_activity_unread">Nueva</string>
+    <string name="social_activity_mark_read">Marcar como leída</string>
+    <string name="social_activity_mark_all">Marcar todo como leído</string>
+    <string name="social_activity_empty">Todavía no hay actividad de tu círculo.</string>
+    <string name="social_activity_unavailable">La actividad no está disponible en este momento.</string>
+    <string name="social_activity_source_unavailable">Esta publicación ya no está disponible.</string>
+    <string name="social_activity_more">Ver actividad anterior</string>
+    <string name="social_activity_loading">Cargando actividad…</string>
+    <string name="social_activity_error">No se pudo cargar la actividad.</string>
+    <string name="social_activity_refresh">Actualizar</string>
+</resources>

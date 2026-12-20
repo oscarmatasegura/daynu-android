@@ -1,0 +1,18 @@
+<resources>
+    <string name="widget_no_goals">Sin metas</string>
+    <string name="widget_progress_accessibility">%1$d de %2$d objetivos completados</string>
+    <string name="widget_streak_short">%1$d d</string>
+    <string name="widget_streak_yesterday">%1$d d · ayer</string>
+    <string name="widget_streak_accessibility">%1$s. %2$s.</string>
+    <string name="widget_streak_empty">Racha de días documentados.</string>
+    <string name="widget_until_yesterday">Hasta ayer</string>
+    <string name="widget_open">Abrir Daynu</string>
+    <string name="widget_all_done">Todo hecho</string>
+    <string name="widget_day_done">Jornada completada</string>
+    <string name="widget_add_goal">Añadir un objetivo</string>
+    <string name="widget_view_goals">Ver mis objetivos</string>
+    <plurals name="widget_pending">
+        <item quantity="one">%1$d objetivo pendiente</item>
+        <item quantity="other">%1$d objetivos pendientes</item>
+    </plurals>
+</resources>

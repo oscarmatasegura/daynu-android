@@ -1,0 +1,18 @@
+<resources>
+    <string name="widget_no_goals">Sense objectius</string>
+    <string name="widget_progress_accessibility">%1$d de %2$d objectius completats</string>
+    <string name="widget_streak_short">%1$d d</string>
+    <string name="widget_streak_yesterday">%1$d d · ahir</string>
+    <string name="widget_streak_accessibility">%1$s. %2$s.</string>
+    <string name="widget_streak_empty">Ratxa de dies documentats.</string>
+    <string name="widget_until_yesterday">Fins ahir</string>
+    <string name="widget_open">Obre Daynu</string>
+    <string name="widget_all_done">Tot fet</string>
+    <string name="widget_day_done">Jornada completada</string>
+    <string name="widget_add_goal">Afegeix un objectiu</string>
+    <string name="widget_view_goals">Mostra els meus objectius</string>
+    <plurals name="widget_pending">
+        <item quantity="one">%1$d objectiu pendent</item>
+        <item quantity="other">%1$d objectius pendents</item>
+    </plurals>
+</resources>

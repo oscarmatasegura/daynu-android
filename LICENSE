@@ -1,0 +1,19 @@
+Copyright (c) 2026 Oscar Mata Segura. All rights reserved.
+
+Portfolio & Local Evaluation License
+
+Permission is hereby granted to view, clone, and compile this repository locally
+solely for personal evaluation, technical review, and recruitment purposes.
+
+Without prior written permission from the copyright holder, you may NOT:
+  - Redistribute, sublicense, publish, or sell this software or modified versions.
+  - Use the Daynu name, logo, Nu Avatar artwork, or branding in other products.
+  - Deploy this codebase as a competing service or public application.
+
+Third-Party Components
+Bundled fonts and external dependencies remain governed by their respective
+open-source licenses. See THIRD_PARTY_NOTICES.md for details.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

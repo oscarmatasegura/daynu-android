@@ -1,0 +1,28 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/invite
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/invite/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/recover
+  Cache-Control: no-store
+
+/recover/*
+  Cache-Control: no-store
+
+/.well-known/assetlinks.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=300
+
+/invitation/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow

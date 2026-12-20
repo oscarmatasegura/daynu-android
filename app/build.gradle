@@ -1,0 +1,117 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+    id 'org.jetbrains.kotlin.android' version '2.1.20'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.1.20'
+    id 'com.google.devtools.ksp' version '2.1.20-1.0.32'
+}
+
+android {
+    namespace 'app.daynu'
+    compileSdk 35
+    def isSocialQa = providers.gradleProperty('daynuSocialQa').orNull == 'true'
+    def isTransitionCandidate = providers.gradleProperty('daynuTransitionCandidate').orNull == 'true'
+    if (isSocialQa && isTransitionCandidate) throw new GradleException('Select only one Daynu distribution channel')
+    defaultConfig {
+        applicationId 'app.daynu'
+        minSdk 26
+        targetSdk 35
+        versionCode(isSocialQa ? 18 : 25)
+        versionName(isSocialQa ? '0.10.0' : '0.12.5')
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        def firebasePath = providers.gradleProperty('daynuFirebaseConfig').orNull
+        if (firebasePath) {
+            def firebase = new groovy.json.JsonSlurper().parse(rootProject.file(firebasePath))
+            def packageName = isSocialQa ? 'app.daynu.socialqa' : 'app.daynu'
+            def client = firebase.client.find { it.client_info.android_client_info?.package_name == packageName }
+            def appId = client?.client_info?.mobilesdk_app_id
+            def apiKey = client?.api_key?.find { it.current_key }?.current_key
+            def projectId = firebase.project_info?.project_id
+            def senderId = firebase.project_info?.project_number
+            if (![appId, apiKey, projectId, senderId].every { it instanceof String && it ==~ /[a-zA-Z0-9:_-]+/ }) {
+                throw new GradleException("Firebase configuration must contain an Android app for ${packageName}")
+            }
+            resValue 'string', 'google_app_id', appId
+            resValue 'string', 'google_api_key', apiKey
+            resValue 'string', 'gcm_defaultSenderId', senderId
+            resValue 'string', 'project_id', projectId
+        }
+        def socialHost = providers.gradleProperty('daynuSocialLinkHost').orElse('invalid.invalid').get().toLowerCase(Locale.ROOT)
+        if (!(socialHost ==~ /[a-z0-9.-]+/)) throw new GradleException('Invalid Daynu Social invitation host')
+        def socialKey = providers.gradleProperty('daynuSocialPublishableKey').orElse('').get()
+        if (socialKey && !socialKey.startsWith('sb_publishable_')) {
+            def claims
+            try {
+                def parts = socialKey.split('\\.')
+                if (parts.length == 3) {
+                    claims = new groovy.json.JsonSlurper().parseText(new String(Base64.urlDecoder.decode(parts[1]), 'UTF-8'))
+                }
+            } catch (IllegalArgumentException | groovy.json.JsonException ignored) {
+                // Reject malformed or non-public credentials without logging their value.
+            }
+            if (claims?.role != 'anon') throw new GradleException('Use a Supabase publishable or legacy anon key for Daynu Social')
+        }
+        manifestPlaceholders.daynuSocialLinkHost = socialHost
+        def googleClientId = providers.gradleProperty('daynuGoogleWebClientId').orElse('').get()
+        if (googleClientId && !(googleClientId ==~ /[a-zA-Z0-9-]+[.]apps[.]googleusercontent[.]com/)) {
+            throw new GradleException('Use a Google OAuth Web client ID for Daynu Social')
+        }
+        buildConfigField 'String', 'DAYNU_GOOGLE_WEB_CLIENT_ID', groovy.json.JsonOutput.toJson(googleClientId)
+        manifestPlaceholders.appLabel = isSocialQa ? 'Daynu QA' : 'Daynu'
+        manifestPlaceholders.appIcon = isSocialQa ? '@mipmap/daynu_qa' : '@mipmap/daynu'
+        buildConfigField 'String', 'DAYNU_SOCIAL_LINK_HOST', groovy.json.JsonOutput.toJson(socialHost)
+        buildConfigField 'String', 'DAYNU_SOCIAL_URL', groovy.json.JsonOutput.toJson(providers.gradleProperty('daynuSocialUrl').orElse('').get())
+        buildConfigField 'String', 'DAYNU_SOCIAL_KEY', groovy.json.JsonOutput.toJson(socialKey)
+    }
+    signingConfigs {
+        def uploadStoreFile = providers.gradleProperty('daynuUploadStoreFile').orNull
+        if (uploadStoreFile) {
+            release {
+                storeFile file(uploadStoreFile)
+                storePassword providers.gradleProperty('daynuUploadStorePassword').get()
+                keyAlias providers.gradleProperty('daynuUploadKeyAlias').get()
+                keyPassword providers.gradleProperty('daynuUploadKeyPassword').get()
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            if (isSocialQa) applicationIdSuffix '.socialqa'
+        }
+        release {
+            minifyEnabled false
+            if (signingConfigs.findByName('release') != null) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+    buildFeatures { compose true; buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all { systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2' }
+    }
+    sourceSets.test.resources.srcDir 'schemas'
+}
+ksp { arg('room.schemaLocation', "$projectDir/schemas") }
+
+dependencies {
+    implementation platform('androidx.compose:compose-bom:2025.04.01')
+    implementation 'androidx.credentials:credentials:1.5.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.5.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.8.7'
+    implementation 'androidx.room:room-runtime:2.7.1'
+    implementation 'androidx.room:room-ktx:2.7.1'
+    ksp 'androidx.room:room-compiler:2.7.1'
+    implementation 'androidx.glance:glance-appwidget:1.1.1'
+    implementation 'androidx.work:work-runtime-ktx:2.10.1'
+    implementation 'com.google.firebase:firebase-messaging:24.1.2'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}

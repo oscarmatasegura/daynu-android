@@ -1,0 +1,40 @@
+title = "Daynu Portfolio Secret Scanning Config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "supabase-secret-key"
+description = "Supabase secret or personal access token"
+regex = '''\b(sb_secret_|sbp_)[A-Za-z0-9_-]{16,}\b'''
+tags = ["supabase", "secret"]
+
+[[rules]]
+id = "brevo-smtp-api-key"
+description = "Brevo API or SMTP key"
+regex = '''\b(xkeysib|xsmtpsib)-[A-Za-z0-9-]{20,}\b'''
+tags = ["brevo", "smtp", "secret"]
+
+[[rules]]
+id = "university-email-address"
+description = "Accidental personal university email address"
+regex = '''[A-Za-z0-9._%+-]+@estudiantat\.[A-Za-z0-9.-]+\.edu'''
+tags = ["pii", "email"]
+
+[[rules]]
+id = "local-user-home-path"
+description = "Accidental absolute local user directory path"
+regex = '''([A-Za-z]:\\Users\\[^\\\s"'<>|]+|/Users/[^/\s"'<>|]+)'''
+tags = ["privacy", "local-path"]
+
+[allowlist]
+description = "Allow documented placeholder templates, ephemeral test fixtures, and ignored build caches"
+paths = [
+  '''\.example$''',
+  '''^\.gitleaks\.toml$''',
+  '''^supabase/functions/daynu-social-push/dispatch_test\.ts$''',
+  '''(^|/)build/''',
+  '''^\.gradle/''',
+  '''^\.kotlin/''',
+  '''^\.wrangler/''',
+]

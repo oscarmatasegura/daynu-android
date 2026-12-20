@@ -1,0 +1,13 @@
+<resources>
+    <string name="imported_archives">Archivos importados</string>
+    <string name="import_description">Abre un ZIP de Daynu en este espacio como archivo separado de solo lectura. Tus datos actuales se conservan.</string>
+    <string name="import_choose">Elegir una copia ZIP</string>
+    <string name="import_failed">No se pudo abrir o importar esta copia. Comprueba el archivo, el espacio libre y la cuenta activa.</string>
+    <string name="import_entry">Archivo %1$s</string>
+    <string name="import_counts">Días %1$d · Objetivos %2$d · Fotos %3$d</string>
+    <string name="import_highlight">Destacado de %1$s</string>
+    <string name="import_photo">Recuerdo importado</string>
+    <string name="import_confirm_title">¿Guardar este ZIP como archivo separado?</string>
+    <string name="import_confirm">Guardar archivo</string>
+    <string name="export_transition">Exportar un ZIP de migración</string>
+</resources>

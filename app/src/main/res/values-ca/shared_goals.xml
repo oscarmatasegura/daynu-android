@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shared_goal_label">Meta conjunta</string>
+    <string name="shared_goal_propose">Proposa una meta conjunta</string>
+    <string name="shared_goal_visible_to_pair">Totes dues persones del xat poden veure aquests detalls.</string>
+    <string name="shared_goal_title">Títol</string>
+    <string name="shared_goal_description">Descripció (opcional)</string>
+    <string name="shared_goal_pending">Pendent d’acord</string>
+    <string name="shared_goal_active">En marxa</string>
+    <string name="shared_goal_completed">Completada conjuntament</string>
+    <string name="shared_goal_rejected">Rebutjada</string>
+    <string name="shared_goal_cancelled">Retirada</string>
+    <string name="shared_goal_abandoned">Abandonada</string>
+    <string name="shared_goal_unavailable">Aquesta meta conjunta no està disponible.</string>
+    <string name="shared_goal_stale">La proposta ha canviat. Revisa’n l’última versió.</string>
+    <string name="shared_goal_rate_limited">Massa propostes. Torna-ho a provar més tard.</string>
+    <string name="shared_goal_my_done">Has marcat la teva part com a feta</string>
+    <string name="shared_goal_peer_done">La teva amistat ha marcat la seva part com a feta</string>
+    <string name="shared_goal_reject">Rebutja</string>
+    <string name="shared_goal_counter">Suggereix canvis</string>
+    <string name="shared_goal_leave">Abandona la meta</string>
+    <string name="shared_goal_accept">Accepta</string>
+    <string name="shared_goal_complete">Marca-la com a feta</string>
+    <string name="shared_goal_scheduled">Programada</string>
+    <string name="shared_goal_expired">Caducada</string>
+    <string name="shared_goal_date_optional">Data (opcional)</string>
+    <string name="shared_goal_no_date">Sense data</string>
+    <string name="shared_goal_pick_date">Tria data</string>
+    <string name="shared_goal_clear_date">Treure data</string>
+    <string name="shared_goal_past_date">Tria avui o una data futura, o treu la data.</string>
+    <string name="shared_goal_section_today">Amb amistats</string>
+    <string name="shared_goal_section_goals">Metes conjuntes</string>
+    <string name="shared_goal_with_friend">Amb %1$s</string>
+    <string name="shared_goal_save_memory">Desa un record personal</string>
+    <string name="shared_goal_share_experience">Publica l’experiència</string>
+    <string name="shared_goal_zone_note">Zona acordada: %1$s</string>
+    <string name="shared_goal_memory_saved">Afegit a Avui per desar-hi fotos i notes.</string>
+    <string name="shared_goal_tab">Conjuntes</string>
+    <string name="shared_goal_empty_goals">Les metes conjuntes que acceptis al xat apareixeran aquí.</string>
+    <string name="shared_goal_group_active">Actives</string>
+    <string name="shared_goal_group_scheduled">Programades</string>
+    <string name="shared_goal_group_completed">Completades</string>
+</resources>

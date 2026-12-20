@@ -1,0 +1,24 @@
+<resources>
+    <string name="social_activity">Activity</string>
+    <string name="social_activity_new">New activity</string>
+    <string name="social_activity_back">‹  Activity</string>
+    <string name="social_activity_back_to_social">‹  Social</string>
+    <string name="social_activity_post">Post</string>
+    <string name="social_activity_request">%1$s sent you a friend request</string>
+    <string name="social_activity_accepted">%1$s accepted your friend request</string>
+    <string name="social_activity_cheer">%1$s cheered your achievement</string>
+    <string name="social_activity_comment">%1$s commented on your achievement</string>
+    <string name="social_activity_comment_reply">%1$s replied to your comment</string>
+    <string name="social_activity_shared_goal_update">%1$s updated a shared goal</string>
+    <string name="social_activity_shared_goal_completed">%1$s completed a shared goal with you</string>
+    <string name="social_activity_unread">New</string>
+    <string name="social_activity_mark_read">Mark as read</string>
+    <string name="social_activity_mark_all">Mark all as read</string>
+    <string name="social_activity_empty">There is no activity from your circle yet.</string>
+    <string name="social_activity_unavailable">Activity is currently unavailable.</string>
+    <string name="social_activity_source_unavailable">This post is no longer available.</string>
+    <string name="social_activity_more">View older activity</string>
+    <string name="social_activity_loading">Loading activity…</string>
+    <string name="social_activity_error">Could not load activity.</string>
+    <string name="social_activity_refresh">Refresh</string>
+</resources>

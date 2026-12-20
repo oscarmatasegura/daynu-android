@@ -1,0 +1,48 @@
+# Build & IDE caches
+.gradle/
+.idea/
+.kotlin/
+.wrangler/
+.firebase/
+**/build/
+*.iml
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local tooling, QA artifacts & private downloads
+.daynu-tools/
+.codex-attachments/
+downloads/
+supabase/.temp/
+supabase/.branches/
+
+# Local config & secrets (keep *.example templates tracked)
+local.properties
+gradle-dev.properties
+google-services.json
+.env
+.env.*
+!.env.example
+!*.example
+
+# Signing material, certificates & keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+service-account*.json
+
+# Binaries, databases, backups & logs
+*.apk
+*.aab
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.zip
+*.log

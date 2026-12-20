@@ -1,0 +1,2 @@
+/invite /invitation/ 200
+/invite/* /invitation/ 200

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shared_goal_label">Meta conjunta</string>
+    <string name="shared_goal_propose">Proponer una meta juntos</string>
+    <string name="shared_goal_visible_to_pair">Ambas personas del chat pueden ver estos detalles.</string>
+    <string name="shared_goal_title">Título</string>
+    <string name="shared_goal_description">Descripción (opcional)</string>
+    <string name="shared_goal_pending">Pendiente de acuerdo</string>
+    <string name="shared_goal_active">En marcha</string>
+    <string name="shared_goal_completed">Completada juntos</string>
+    <string name="shared_goal_rejected">Rechazada</string>
+    <string name="shared_goal_cancelled">Retirada</string>
+    <string name="shared_goal_abandoned">Abandonada</string>
+    <string name="shared_goal_unavailable">Esta meta conjunta no está disponible.</string>
+    <string name="shared_goal_stale">La propuesta ha cambiado. Revisa la última versión.</string>
+    <string name="shared_goal_rate_limited">Demasiadas propuestas. Inténtalo más tarde.</string>
+    <string name="shared_goal_my_done">Has marcado tu parte como hecha</string>
+    <string name="shared_goal_peer_done">Tu amistad ha marcado su parte como hecha</string>
+    <string name="shared_goal_reject">Rechazar</string>
+    <string name="shared_goal_counter">Sugerir cambios</string>
+    <string name="shared_goal_leave">Abandonar meta</string>
+    <string name="shared_goal_accept">Aceptar</string>
+    <string name="shared_goal_complete">Marcar como hecha</string>
+    <string name="shared_goal_scheduled">Programada</string>
+    <string name="shared_goal_expired">Caducada</string>
+    <string name="shared_goal_date_optional">Fecha (opcional)</string>
+    <string name="shared_goal_no_date">Sin fecha</string>
+    <string name="shared_goal_pick_date">Elegir fecha</string>
+    <string name="shared_goal_clear_date">Quitar fecha</string>
+    <string name="shared_goal_past_date">Elige hoy o una fecha futura, o quita la fecha.</string>
+    <string name="shared_goal_section_today">Con amigos</string>
+    <string name="shared_goal_section_goals">Metas conjuntas</string>
+    <string name="shared_goal_with_friend">Con %1$s</string>
+    <string name="shared_goal_save_memory">Guardar recuerdo personal</string>
+    <string name="shared_goal_share_experience">Publicar experiencia</string>
+    <string name="shared_goal_zone_note">Zona acordada: %1$s</string>
+    <string name="shared_goal_memory_saved">Añadido a Hoy para guardar fotos y notas.</string>
+    <string name="shared_goal_tab">Conjuntas</string>
+    <string name="shared_goal_empty_goals">Las metas conjuntas que aceptes en el chat aparecerán aquí.</string>
+    <string name="shared_goal_group_active">Activas</string>
+    <string name="shared_goal_group_scheduled">Programadas</string>
+    <string name="shared_goal_group_completed">Completadas</string>
+</resources>

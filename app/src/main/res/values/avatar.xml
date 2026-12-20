@@ -1,0 +1,168 @@
+<resources>
+  <string-array name="avatar_skin">
+    <item>Look</item>
+    <item>Skin</item>
+    <item>Ivory</item>
+    <item>Peach</item>
+    <item>Honey</item>
+    <item>Copper</item>
+    <item>Brown</item>
+    <item>Ebony</item>
+    <item>Porcelain</item>
+    <item>Olive</item>
+    <item>Mahogany</item>
+    <item>Walnut</item>
+  </string-array>
+  <string-array name="avatar_shape">
+    <item>Look</item>
+    <item>Face shape</item>
+    <item>Oval</item>
+    <item>Round</item>
+    <item>Long</item>
+    <item>Square</item>
+    <item>Angular</item>
+    <item>Soft</item>
+  </string-array>
+  <string-array name="avatar_frame">
+    <item>Look</item>
+    <item>Build</item>
+    <item>Medium</item>
+    <item>Narrow</item>
+    <item>Wide</item>
+  </string-array>
+  <string-array name="avatar_hair">
+    <item>Hair</item>
+    <item>Hairstyle</item>
+    <item>Wave</item>
+    <item>Curls</item>
+    <item>Short</item>
+    <item>Shoulder-length</item>
+    <item>Shaved</item>
+    <item>Brush cut</item>
+    <item>Straight</item>
+    <item>Locks</item>
+    <item>Bob</item>
+    <item>Long straight</item>
+    <item>Wavy</item>
+    <item>Afro</item>
+    <item>Ponytail</item>
+    <item>Bun</item>
+    <item>Pompadour</item>
+    <item>Mullet</item>
+  </string-array>
+  <string-array name="avatar_haircolor">
+    <item>Hair</item>
+    <item>Color</item>
+    <item>Ink</item>
+    <item>Brown</item>
+    <item>Copper</item>
+    <item>Sand</item>
+    <item>Lavender</item>
+    <item>Hazelnut</item>
+    <item>Gray</item>
+    <item>White</item>
+    <item>Blue</item>
+    <item>Pink</item>
+  </string-array>
+  <string-array name="avatar_face">
+    <item>Face</item>
+    <item>Expression</item>
+    <item>Calm</item>
+    <item>Smile</item>
+    <item>Freckles</item>
+    <item>Relaxed</item>
+    <item>Mischievous</item>
+  </string-array>
+  <string-array name="avatar_eyes">
+    <item>Face</item>
+    <item>Eye color</item>
+    <item>Brown</item>
+    <item>Green</item>
+    <item>Blue</item>
+    <item>Violet</item>
+    <item>Amber</item>
+    <item>Gray</item>
+  </string-array>
+  <string-array name="avatar_eyeshape">
+    <item>Face</item>
+    <item>Eyes</item>
+    <item>Almond</item>
+    <item>Round</item>
+    <item>Narrow</item>
+    <item>Upturned</item>
+  </string-array>
+  <string-array name="avatar_brows">
+    <item>Face</item>
+    <item>Eyebrows</item>
+    <item>Soft</item>
+    <item>Thin</item>
+    <item>Thick</item>
+    <item>Straight</item>
+    <item>Arched</item>
+  </string-array>
+  <string-array name="avatar_nose">
+    <item>Face</item>
+    <item>Nose</item>
+    <item>Short</item>
+    <item>Round</item>
+    <item>Straight</item>
+    <item>Wide</item>
+  </string-array>
+  <string-array name="avatar_beard">
+    <item>Face</item>
+    <item>Facial hair</item>
+    <item>None</item>
+    <item>Short</item>
+    <item>Full</item>
+    <item>Mustache</item>
+    <item>Goatee</item>
+    <item>Stubble</item>
+  </string-array>
+  <string-array name="avatar_top">
+    <item>Clothes</item>
+    <item>Top</item>
+    <item>T-shirt</item>
+    <item>Sweatshirt</item>
+    <item>Jacket</item>
+    <item>Hood</item>
+    <item>Shirt</item>
+    <item>Sweater</item>
+    <item>Sportswear</item>
+    <item>Outer layer</item>
+  </string-array>
+  <string-array name="avatar_topcolor">
+    <item>Clothes</item>
+    <item>Color</item>
+    <item>Lavender</item>
+    <item>Saffron</item>
+    <item>Green</item>
+    <item>Midnight blue</item>
+    <item>Coral</item>
+    <item>Plum</item>
+    <item>Ice</item>
+    <item>Terracotta</item>
+    <item>Petrol blue</item>
+  </string-array>
+  <string-array name="avatar_accessory">
+    <item>Extras</item>
+    <item>Accessory</item>
+    <item>None</item>
+    <item>Round glasses</item>
+    <item>Earring</item>
+    <item>Scarf</item>
+    <item>Square glasses</item>
+    <item>Sunglasses</item>
+    <item>Necklace</item>
+    <item>Cap</item>
+    <item>Beanie</item>
+  </string-array>
+  <string-array name="avatar_backdrop">
+    <item>Background</item>
+    <item>Scene</item>
+    <item>Daynu horizon</item>
+    <item>Lavender sky</item>
+    <item>Sunset</item>
+    <item>Night</item>
+    <item>Hills</item>
+  </string-array>
+</resources>

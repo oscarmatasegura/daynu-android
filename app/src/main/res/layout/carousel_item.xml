@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/goal_card" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical">
+    <TextView android:id="@+id/goal_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:maxLines="2" android:ellipsize="end" android:includeFontPadding="false"
+        android:textStyle="bold" android:textColor="#F6F3FA" android:textSize="17sp"/>
+    <TextView android:id="@+id/goal_action" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:maxLines="1" android:includeFontPadding="false" android:text="@string/widget_mark"
+        android:textColor="#FFD447" android:textSize="11sp"/>
+</LinearLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shared_goal_label">Shared goal</string>
+    <string name="shared_goal_propose">Propose a shared goal</string>
+    <string name="shared_goal_visible_to_pair">Both people in this chat can see these details.</string>
+    <string name="shared_goal_title">Title</string>
+    <string name="shared_goal_description">Description (optional)</string>
+    <string name="shared_goal_pending">Awaiting agreement</string>
+    <string name="shared_goal_active">In progress</string>
+    <string name="shared_goal_completed">Completed together</string>
+    <string name="shared_goal_rejected">Declined</string>
+    <string name="shared_goal_cancelled">Withdrawn</string>
+    <string name="shared_goal_abandoned">Left</string>
+    <string name="shared_goal_unavailable">This shared goal is unavailable.</string>
+    <string name="shared_goal_stale">The proposal changed. Review the latest version.</string>
+    <string name="shared_goal_rate_limited">Too many proposals. Try again later.</string>
+    <string name="shared_goal_my_done">You marked it done</string>
+    <string name="shared_goal_peer_done">Your friend marked it done</string>
+    <string name="shared_goal_reject">Decline</string>
+    <string name="shared_goal_counter">Suggest changes</string>
+    <string name="shared_goal_leave">Leave goal</string>
+    <string name="shared_goal_accept">Accept</string>
+    <string name="shared_goal_complete">Mark as done</string>
+    <string name="shared_goal_scheduled">Scheduled</string>
+    <string name="shared_goal_expired">Expired</string>
+    <string name="shared_goal_date_optional">Date (optional)</string>
+    <string name="shared_goal_no_date">No date</string>
+    <string name="shared_goal_pick_date">Choose date</string>
+    <string name="shared_goal_clear_date">Remove date</string>
+    <string name="shared_goal_past_date">Choose today or a future date, or remove the date.</string>
+    <string name="shared_goal_section_today">With friends</string>
+    <string name="shared_goal_section_goals">Shared goals</string>
+    <string name="shared_goal_with_friend">With %1$s</string>
+    <string name="shared_goal_save_memory">Save personal memory</string>
+    <string name="shared_goal_share_experience">Share experience</string>
+    <string name="shared_goal_zone_note">Agreed timezone: %1$s</string>
+    <string name="shared_goal_memory_saved">Added to Today so you can add photos and notes.</string>
+    <string name="shared_goal_tab">Shared</string>
+    <string name="shared_goal_empty_goals">Shared goals you accept together in chat will appear here.</string>
+    <string name="shared_goal_group_active">Active</string>
+    <string name="shared_goal_group_scheduled">Scheduled</string>
+    <string name="shared_goal_group_completed">Completed</string>
+</resources>

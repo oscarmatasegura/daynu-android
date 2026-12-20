@@ -1,0 +1,168 @@
+<resources>
+  <string-array name="avatar_skin">
+    <item>Aspecto</item>
+    <item>Piel</item>
+    <item>Marfil</item>
+    <item>Melocotón</item>
+    <item>Miel</item>
+    <item>Cobre</item>
+    <item>Castaño</item>
+    <item>Ébano</item>
+    <item>Porcelana</item>
+    <item>Oliva</item>
+    <item>Caoba</item>
+    <item>Nuez</item>
+  </string-array>
+  <string-array name="avatar_shape">
+    <item>Aspecto</item>
+    <item>Contorno</item>
+    <item>Ovalado</item>
+    <item>Redondo</item>
+    <item>Alargado</item>
+    <item>Cuadrado</item>
+    <item>Angular</item>
+    <item>Suave</item>
+  </string-array>
+  <string-array name="avatar_frame">
+    <item>Aspecto</item>
+    <item>Silueta</item>
+    <item>Media</item>
+    <item>Estrecha</item>
+    <item>Ancha</item>
+  </string-array>
+  <string-array name="avatar_hair">
+    <item>Pelo</item>
+    <item>Peinado</item>
+    <item>Onda</item>
+    <item>Rizos</item>
+    <item>Corto</item>
+    <item>Melena</item>
+    <item>Rapado</item>
+    <item>Cepillo</item>
+    <item>Recto</item>
+    <item>Mechones</item>
+    <item>Bob</item>
+    <item>Largo liso</item>
+    <item>Ondulado</item>
+    <item>Afro</item>
+    <item>Coleta</item>
+    <item>Moño</item>
+    <item>Pompadour</item>
+    <item>Mullet</item>
+  </string-array>
+  <string-array name="avatar_haircolor">
+    <item>Pelo</item>
+    <item>Color</item>
+    <item>Tinta</item>
+    <item>Castaño</item>
+    <item>Cobre</item>
+    <item>Arena</item>
+    <item>Lavanda</item>
+    <item>Avellana</item>
+    <item>Gris</item>
+    <item>Blanco</item>
+    <item>Azul</item>
+    <item>Rosa</item>
+  </string-array>
+  <string-array name="avatar_face">
+    <item>Rostro</item>
+    <item>Expresión</item>
+    <item>En calma</item>
+    <item>Sonrisa</item>
+    <item>Pecas</item>
+    <item>Relajada</item>
+    <item>Pícara</item>
+  </string-array>
+  <string-array name="avatar_eyes">
+    <item>Rostro</item>
+    <item>Color de ojos</item>
+    <item>Castaño</item>
+    <item>Verde</item>
+    <item>Azul</item>
+    <item>Violeta</item>
+    <item>Ámbar</item>
+    <item>Gris</item>
+  </string-array>
+  <string-array name="avatar_eyeshape">
+    <item>Rostro</item>
+    <item>Ojos</item>
+    <item>Almendrados</item>
+    <item>Redondos</item>
+    <item>Estrechos</item>
+    <item>Rasgados</item>
+  </string-array>
+  <string-array name="avatar_brows">
+    <item>Rostro</item>
+    <item>Cejas</item>
+    <item>Suaves</item>
+    <item>Finas</item>
+    <item>Gruesas</item>
+    <item>Rectas</item>
+    <item>Arqueadas</item>
+  </string-array>
+  <string-array name="avatar_nose">
+    <item>Rostro</item>
+    <item>Nariz</item>
+    <item>Corta</item>
+    <item>Redonda</item>
+    <item>Recta</item>
+    <item>Ancha</item>
+  </string-array>
+  <string-array name="avatar_beard">
+    <item>Rostro</item>
+    <item>Barba</item>
+    <item>Ninguna</item>
+    <item>Corta</item>
+    <item>Completa</item>
+    <item>Bigote</item>
+    <item>Perilla</item>
+    <item>Incipiente</item>
+  </string-array>
+  <string-array name="avatar_top">
+    <item>Ropa</item>
+    <item>Prenda</item>
+    <item>Camiseta</item>
+    <item>Sudadera</item>
+    <item>Chaqueta</item>
+    <item>Capucha</item>
+    <item>Camisa</item>
+    <item>Jersey</item>
+    <item>Deporte</item>
+    <item>Sobreprenda</item>
+  </string-array>
+  <string-array name="avatar_topcolor">
+    <item>Ropa</item>
+    <item>Color</item>
+    <item>Lavanda</item>
+    <item>Azafrán</item>
+    <item>Verde</item>
+    <item>Azul noche</item>
+    <item>Coral</item>
+    <item>Ciruela</item>
+    <item>Hielo</item>
+    <item>Teja</item>
+    <item>Petróleo</item>
+  </string-array>
+  <string-array name="avatar_accessory">
+    <item>Extras</item>
+    <item>Accesorio</item>
+    <item>Ninguno</item>
+    <item>Gafas redondas</item>
+    <item>Pendiente</item>
+    <item>Pañuelo</item>
+    <item>Gafas rectas</item>
+    <item>Gafas de sol</item>
+    <item>Collar</item>
+    <item>Gorra</item>
+    <item>Gorro</item>
+  </string-array>
+  <string-array name="avatar_backdrop">
+    <item>Fondo</item>
+    <item>Escena</item>
+    <item>Horizonte Daynu</item>
+    <item>Cielo lavanda</item>
+    <item>Atardecer</item>
+    <item>Noche</item>
+    <item>Colinas</item>
+  </string-array>
+</resources>

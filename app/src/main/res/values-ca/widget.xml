@@ -1,0 +1,11 @@
+<resources>
+    <string name="widget_loading_brand">Daynu</string>
+    <string name="widget_description">El sol i els teus objectius del dia</string>
+    <string name="widget_mark">✓  Marca com a fet</string>
+    <string name="widget_preview_goal">Sortir a caminar</string>
+    <string name="widget_preview_date">dg. 22 de nov.</string>
+    <string name="widget_mark_short">✓ Fet</string>
+    <string name="widget_mark_goal">Marca com a fet: %1$s</string>
+    <string name="widget_preview_streak">3 dies de ratxa</string>
+    <string name="widget_preview_progress">2 de 4</string>
+</resources>

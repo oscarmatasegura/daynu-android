@@ -1,0 +1,17 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#171720</item>
+        <item name="android:navigationBarColor">#171720</item>
+        <item name="android:statusBarColor">#171720</item>
+        <item name="android:colorAccent">#FFD447</item>
+    </style>
+    <string name="widget_loading_brand">Daynu</string>
+    <string name="widget_description">The sun and your goals for today</string>
+    <string name="widget_mark">✓  Mark as done</string>
+    <string name="widget_preview_goal">Go for a walk</string>
+    <string name="widget_preview_date">Sun, Nov 22</string>
+    <string name="widget_mark_short">✓ Done</string>
+    <string name="widget_mark_goal">Mark as done: %1$s</string>
+    <string name="widget_preview_streak">3-day streak</string>
+    <string name="widget_preview_progress">2 of 4</string>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="widget_no_goals">No goals</string>
+    <string name="widget_progress_accessibility">%1$d of %2$d goals completed</string>
+    <string name="widget_streak_short">%1$d d</string>
+    <string name="widget_streak_yesterday">%1$d d · yesterday</string>
+    <string name="widget_streak_accessibility">%1$s. %2$s.</string>
+    <string name="widget_streak_empty">Documented days streak.</string>
+    <string name="widget_until_yesterday">Through yesterday</string>
+    <string name="widget_open">Open Daynu</string>
+    <string name="widget_all_done">All done</string>
+    <string name="widget_day_done">Day completed</string>
+    <string name="widget_add_goal">Add a goal</string>
+    <string name="widget_view_goals">View my goals</string>
+    <plurals name="widget_pending">
+        <item quantity="one">%1$d pending goal</item>
+        <item quantity="other">%1$d pending goals</item>
+    </plurals>
+</resources>

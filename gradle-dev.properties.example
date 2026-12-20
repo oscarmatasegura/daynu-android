@@ -1,0 +1,25 @@
+# Optional configuration properties for Daynu builds.
+#
+# Daynu's personal core builds and runs completely offline WITHOUT any of these
+# values. To enable optional Social / Cloud Sync / FCM / Release Signing in a
+# local or self-hosted environment, pass them via -P flags or place them in
+# ~/.gradle/gradle.properties (OUTSIDE the repository).
+#
+# Never commit real API keys, OAuth client IDs, project refs, or signing passwords.
+
+# Supabase (local Docker stack or your own self-hosted / dev project)
+daynuSocialUrl=http://127.0.0.1:54321
+daynuSocialPublishableKey=sb_publishable_REPLACE_WITH_YOUR_PUBLISHABLE_OR_ANON_KEY
+daynuSocialLinkHost=invalid.invalid
+
+# Optional Google Sign-In OAuth Web Client ID
+daynuGoogleWebClientId=REPLACE_WITH_YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
+
+# Optional Firebase Android config path (keep google-services.json outside Git)
+daynuFirebaseConfig=/path/outside/repo/google-services.json
+
+# Optional release signing (NEVER store keystores or passwords in Git)
+daynuUploadStoreFile=/path/outside/repo/upload.jks
+daynuUploadStorePassword=REPLACE_WITH_STORE_PASSWORD
+daynuUploadKeyAlias=REPLACE_WITH_KEY_ALIAS
+daynuUploadKeyPassword=REPLACE_WITH_KEY_PASSWORD

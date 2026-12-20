@@ -1,0 +1,40 @@
+<resources>
+    <string name="nav_today">Hoy</string>
+    <string name="nav_goals">Metas</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_social">Social</string>
+    <string name="goals_icon_pending_desc">Metas pendientes: %1$s</string>
+    <string name="goals_icon_none_desc">Sin metas pendientes</string>
+    <string name="goals_icon_weekly">semanales</string>
+    <string name="goals_icon_monthly">mensuales</string>
+    <string name="goals_icon_shared">conjuntas</string>
+    <string name="today_prompt">¿Qué te gustaría hacer hoy?</string>
+    <string name="today_documented">Hoy documentado</string>
+    <string name="streak_yesterday">Racha hasta ayer</string>
+    <string name="today_until">Hasta las %1$s</string>
+    <string name="today_local_end"> · %1$s aquí</string>
+    <string name="today_locked">El reloj indica una jornada cerrada. Revisa la fecha del teléfono o corrige el historial.</string>
+    <string name="today_add">+   Añadir algo</string>
+    <string name="today_cancelled">%1$s · cancelado</string>
+    <string name="today_save_memory_goal">Guardar recuerdo de %1$s</string>
+    <string name="today_publish">✦ Publicar logro</string>
+    <string name="today_document_streak">Documenta un logro para la racha</string>
+    <string name="today_save_memory">Guardar un recuerdo</string>
+    <string name="not_now">Ahora no</string>
+    <string name="today_reminder_intro">¿Quieres que Daynu te eche una mano?</string>
+    <string name="today_reminder_tone">Elige cuándo recibir avisos y con qué tono.</string>
+    <string name="today_reminder_config">Configurar avisos</string>
+    <string name="today_widget_intro">Tu sol en la pantalla de inicio</string>
+    <string name="today_widget_help">Mantén pulsado el escritorio, abre Widgets y elige Daynu.</string>
+    <string name="today_widget_add">Añadir widget</string>
+    <string name="got_it">Entendido</string>
+    <string name="today_progress">%1$d de %2$d</string>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d día de racha</item>
+        <item quantity="other">%1$d días de racha</item>
+    </plurals>
+    <plurals name="goal_memories">
+        <item quantity="one">%1$d recuerdo de %2$s</item>
+        <item quantity="other">%1$d recuerdos de %2$s</item>
+    </plurals>
+</resources>

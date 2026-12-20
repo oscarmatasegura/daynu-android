@@ -1,0 +1,26 @@
+{{ $locale := "" }}{{ with .Data }}{{ $locale = printf "%s" .locale }}{{ end }}
+<!doctype html>
+<html lang="{{ if eq $locale "ca" }}ca{{ else if eq $locale "es" }}es{{ else }}en{{ end }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if eq $locale "ca" }}S’ha desvinculat un mètode d’accés{{ else if eq $locale "es" }}Se ha desvinculado un método de acceso{{ else }}A sign-in method was removed{{ end }}</title>
+</head>
+<body style="margin:0;background-color:#171720;color:#ffffff;font-family:'Nunito Sans',Arial,Helvetica,sans-serif">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#171720;color:#ffffff">
+<tr><td align="center" style="padding:24px">
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:520px;text-align:center">
+<tr><td style="padding:24px 12px">
+<div aria-hidden="true" style="color:#FFD447;font-size:28px;line-height:30px">●</div>
+<div aria-hidden="true" style="margin:0 auto 12px;width:44px;border-top:2px solid #B4A0FF"></div>
+<div style="color:#FFD447;font-size:24px;font-weight:bold">Daynu</div>
+<h1 style="font-size:24px;margin:24px 0 12px">{{ if eq $locale "ca" }}S’ha desvinculat un mètode d’accés{{ else if eq $locale "es" }}Se ha desvinculado un método de acceso{{ else }}A sign-in method was removed{{ end }}</h1>
+<p style="line-height:1.5">{{ if eq $locale "ca" }}S’ha actualitzat un ajust de seguretat del teu compte de Daynu.{{ else if eq $locale "es" }}Se ha actualizado un ajuste de seguridad de tu cuenta de Daynu.{{ else }}A security setting on your Daynu account was updated.{{ end }}</p>
+<p style="line-height:1.5">{{ if eq $locale "ca" }}Si no has fet aquest canvi, restableix la contrasenya a Daynu i contacta amb el suport.{{ else if eq $locale "es" }}Si no hiciste este cambio, restablece la contraseña en Daynu y contacta con soporte.{{ else }}If you didn’t make this change, reset your password in Daynu and contact support.{{ end }}</p>
+<p lang="en" style="margin-top:24px;color:#B4A0FF">Every day, something nu.</p>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

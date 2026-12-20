@@ -1,0 +1,168 @@
+<resources>
+  <string-array name="avatar_skin">
+    <item>Aspecte</item>
+    <item>Pell</item>
+    <item>Marfil</item>
+    <item>Préssec</item>
+    <item>Mel</item>
+    <item>Coure</item>
+    <item>Castany</item>
+    <item>Banús</item>
+    <item>Porcellana</item>
+    <item>Oliva</item>
+    <item>Caoba</item>
+    <item>Noguera</item>
+  </string-array>
+  <string-array name="avatar_shape">
+    <item>Aspecte</item>
+    <item>Contorn</item>
+    <item>Ovalat</item>
+    <item>Rodó</item>
+    <item>Allargat</item>
+    <item>Quadrat</item>
+    <item>Angular</item>
+    <item>Suau</item>
+  </string-array>
+  <string-array name="avatar_frame">
+    <item>Aspecte</item>
+    <item>Silueta</item>
+    <item>Mitjana</item>
+    <item>Estreta</item>
+    <item>Ampla</item>
+  </string-array>
+  <string-array name="avatar_hair">
+    <item>Cabell</item>
+    <item>Pentinat</item>
+    <item>Ona</item>
+    <item>Rínxols</item>
+    <item>Curt</item>
+    <item>Melena</item>
+    <item>Rapat</item>
+    <item>Raspall</item>
+    <item>Llis</item>
+    <item>Bleixos</item>
+    <item>Bob</item>
+    <item>Llarg llis</item>
+    <item>Ondulat</item>
+    <item>Afro</item>
+    <item>Cua</item>
+    <item>Monyo</item>
+    <item>Pompadour</item>
+    <item>Mullet</item>
+  </string-array>
+  <string-array name="avatar_haircolor">
+    <item>Cabell</item>
+    <item>Color</item>
+    <item>Tinta</item>
+    <item>Castany</item>
+    <item>Coure</item>
+    <item>Sorra</item>
+    <item>Lavanda</item>
+    <item>Avellana</item>
+    <item>Gris</item>
+    <item>Blanc</item>
+    <item>Blau</item>
+    <item>Rosa</item>
+  </string-array>
+  <string-array name="avatar_face">
+    <item>Rostre</item>
+    <item>Expressió</item>
+    <item>En calma</item>
+    <item>Somriure</item>
+    <item>Pigues</item>
+    <item>Relaxada</item>
+    <item>Trapella</item>
+  </string-array>
+  <string-array name="avatar_eyes">
+    <item>Rostre</item>
+    <item>Color dels ulls</item>
+    <item>Castany</item>
+    <item>Verd</item>
+    <item>Blau</item>
+    <item>Violeta</item>
+    <item>Ambre</item>
+    <item>Gris</item>
+  </string-array>
+  <string-array name="avatar_eyeshape">
+    <item>Rostre</item>
+    <item>Ulls</item>
+    <item>Ametllats</item>
+    <item>Rodons</item>
+    <item>Estrets</item>
+    <item>Esquinçats</item>
+  </string-array>
+  <string-array name="avatar_brows">
+    <item>Rostre</item>
+    <item>Celles</item>
+    <item>Suaus</item>
+    <item>Fines</item>
+    <item>Gruixudes</item>
+    <item>Rectes</item>
+    <item>Arquejades</item>
+  </string-array>
+  <string-array name="avatar_nose">
+    <item>Rostre</item>
+    <item>Nas</item>
+    <item>Curt</item>
+    <item>Rodó</item>
+    <item>Recte</item>
+    <item>Ample</item>
+  </string-array>
+  <string-array name="avatar_beard">
+    <item>Rostre</item>
+    <item>Barba</item>
+    <item>Cap</item>
+    <item>Curta</item>
+    <item>Completa</item>
+    <item>Bigoti</item>
+    <item>Barbeta</item>
+    <item>Incipient</item>
+  </string-array>
+  <string-array name="avatar_top">
+    <item>Roba</item>
+    <item>Peça</item>
+    <item>Samarreta</item>
+    <item>Dessuadora</item>
+    <item>Jaqueta</item>
+    <item>Caputxa</item>
+    <item>Camisa</item>
+    <item>Jersei</item>
+    <item>Esport</item>
+    <item>Sobrepeça</item>
+  </string-array>
+  <string-array name="avatar_topcolor">
+    <item>Roba</item>
+    <item>Color</item>
+    <item>Lavanda</item>
+    <item>Safrà</item>
+    <item>Verd</item>
+    <item>Blau nit</item>
+    <item>Corall</item>
+    <item>Pruna</item>
+    <item>Gel</item>
+    <item>Teula</item>
+    <item>Petroli</item>
+  </string-array>
+  <string-array name="avatar_accessory">
+    <item>Complements</item>
+    <item>Complement</item>
+    <item>Cap</item>
+    <item>Ulleres rodones</item>
+    <item>Arracada</item>
+    <item>Mocador</item>
+    <item>Ulleres rectes</item>
+    <item>Ulleres de sol</item>
+    <item>Collaret</item>
+    <item>Gorra</item>
+    <item>Gorro</item>
+  </string-array>
+  <string-array name="avatar_backdrop">
+    <item>Fons</item>
+    <item>Escena</item>
+    <item>Horitzó Daynu</item>
+    <item>Cel lavanda</item>
+    <item>Posta de sol</item>
+    <item>Nit</item>
+    <item>Turons</item>
+  </string-array>
+</resources>

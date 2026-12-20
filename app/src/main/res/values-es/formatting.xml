@@ -1,0 +1,60 @@
+<resources>
+    <string name="reminders_summary">%1$s · %2$s</string>
+    <string name="reminders_when_enabled">Al activar · %1$s</string>
+    <string name="reminders_new_enabled">Nueva jornada activada</string>
+    <string name="reminders_new_disabled">Nueva jornada desactivada</string>
+    <string name="reminders_pending_interval">Pendientes cada %1$d h</string>
+    <string name="reminders_pending_disabled">Pendientes desactivados</string>
+    <string name="tone_kind">Amable</string>
+    <string name="tone_playful">Con vacile</string>
+    <string name="tone_wry">Sarcástico</string>
+    <string name="avatar_masculine">Masculino</string>
+    <string name="avatar_feminine">Femenino</string>
+    <string name="avatar_neutral">Neutro</string>
+    <string name="avatar_apply_style">¿Aplicar estilo %1$s?</string>
+    <string name="avatar_selected">%1$s, seleccionado</string>
+    <plurals name="memory_count">
+        <item quantity="one">%1$d recuerdo</item>
+        <item quantity="other">%1$d recuerdos</item>
+    </plurals>
+    <plurals name="story_period_count">
+        <item quantity="one">%1$d meta periódica</item>
+        <item quantity="other">%1$d metas periódicas</item>
+    </plurals>
+    <plurals name="shared_achievement_count">
+        <item quantity="one">%1$d logro compartido</item>
+        <item quantity="other">%1$d logros compartidos</item>
+    </plurals>
+    <plurals name="transfer_days">
+        <item quantity="one">%1$d jornada</item>
+        <item quantity="other">%1$d jornadas</item>
+    </plurals>
+    <plurals name="transfer_goals">
+        <item quantity="one">%1$d objetivo</item>
+        <item quantity="other">%1$d objetivos</item>
+    </plurals>
+    <plurals name="transfer_photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d fotos</item>
+    </plurals>
+    <plurals name="progress_done">
+        <item quantity="one">%1$d hecho</item>
+        <item quantity="other">%1$d hechos</item>
+    </plurals>
+    <plurals name="progress_pending">
+        <item quantity="one">%1$d pendiente</item>
+        <item quantity="other">%1$d pendientes</item>
+    </plurals>
+    <plurals name="progress_cancelled">
+        <item quantity="one">%1$d cancelado</item>
+        <item quantity="other">%1$d cancelados</item>
+    </plurals>
+    <plurals name="progress_removed">
+        <item quantity="one">%1$d retirado</item>
+        <item quantity="other">%1$d retirados</item>
+    </plurals>
+    <plurals name="progress_not_done">
+        <item quantity="one">%1$d no realizado</item>
+        <item quantity="other">%1$d no realizados</item>
+    </plurals>
+</resources>
