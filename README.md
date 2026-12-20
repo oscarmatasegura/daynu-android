@@ -19,7 +19,7 @@
 
 ## Product Demo (28s · Music Only)
 
-- **[Watch `daynu-demo-16x9-en.mp4`](docs/media/daynu-demo-16x9-en.mp4)** (`1920×1080`, 30 fps, 3.16 MB, H.264/AAC) — calm, music-only walkthrough covering the 4:00 AM logical day cut-off, photo-documented streaks, flexible weekly/monthly goals, and the privacy-first Android home widget.
+- **[Watch `daynu-demo-16x9-en.mp4`](docs/media/daynu-demo-16x9-en.mp4)** (`1920×1080`, 30 fps, 3.03 MB, H.264/AAC) — calm, music-only walkthrough captured in English covering the 4:00 AM logical day cut-off, photo-documented streaks, flexible weekly/monthly goals, and the privacy-first Android home widget.
 
 ---
 

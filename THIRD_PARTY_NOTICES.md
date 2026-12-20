@@ -41,4 +41,4 @@ This repository includes or depends on the following third-party software and as
 
 | Track | Source | License |
 | --- | --- | --- |
-| *Serene View* (edited to 28 s) | [Mixkit Free Stock Music](https://mixkit.co/free-stock-music/chillout/) | Mixkit Stock Music Free License |
+| *Sleepy Cat* (edited to 28 s) | [Mixkit Free Stock Music](https://mixkit.co/free-stock-music/lo-fi-beats/) | Mixkit Stock Music Free License |
