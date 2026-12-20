@@ -47,7 +47,7 @@ The Android core works **100% offline** with zero backend configuration. When op
 
 ## Optional Social Backend (`supabase/`)
 
-- **Schema & RLS (`supabase/migrations/`):** Deny-by-default PostgreSQL schema with 22 sequential migrations. All client mutations flow through validated RPC functions enforcing email verification, block lists, friendship status, and optimistic version checks on shared goals.
+- **Schema & RLS (`supabase/migrations/`):** Deny-by-default PostgreSQL schema with 23 sequential migrations. All client mutations flow through validated RPC functions enforcing email verification, block lists, friendship status, and optimistic version checks on shared goals.
 - **Media Edge Function (`supabase/functions/daynu-social/`):** Validates JPEG uploads, enforces size/dimension bounds, decodes raw pixels, and re-encodes photo + thumbnail using `jpeg-js` to strip EXIF and GPS metadata before writing to private storage.
 - **Push Dispatch (`supabase/functions/daynu-social-push/`):** Authenticates via constant-time shared secret (`DAYNU_PUSH_SECRET`) and delivers minimal **data-only** FCM HTTP v1 payloads so message/post bodies stay inside Supabase.
 - **Tests (`supabase/tests/`):** pgTAP RLS test suites plus Python HTTP smoke tests verifying OTP flows, privacy boundaries, concurrent idempotent cheers, unfriend/block races, and shared-goal version conflicts.

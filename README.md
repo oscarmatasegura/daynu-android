@@ -1,52 +1,87 @@
-# Daynu — Privacy-First Android App for Goals & Photo Memories
+<div align="center">
 
-![Daynu banner](docs/media/banner.png)
+![Daynu — Privacy-First Android App for Daily Goals & Photo Memories](docs/media/banner.png)
 
-> **Every day, something nu.**  
-> Native Android app for daily goals, gentle routines, photo-documented streaks, and private shared milestones with close friends — **offline-first, ad-free, and privacy-first by design**.
+### Every day, something nu.
 
-**Live site:** [daynu.app](https://daynu.app) · **Platform:** Android 8+ (API 26–35) · **Languages:** English, Spanish, Catalan
+A privacy-first, offline-first **native Android app** that turns daily goals into photo memories — designed and built end-to-end with **Kotlin**, **Jetpack Compose**, **Room**, **Glance**, and **Supabase**.
+
+[**Live Site (daynu.app)**](https://daynu.app) · [**Watch 28s Demo**](#product-demo) · [**App Tour**](#app-tour) · [**Engineering Highlights**](#engineering-highlights) · [**Architecture**](#architecture) · [**Run Locally**](#run-locally)
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1.20-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-BOM%202025.04-4285F4?logo=jetpackcompose&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-2.7.1%20(v8)-3DDC84?logo=android&logoColor=white)
 ![Glance](https://img.shields.io/badge/Glance%20Widget-1.1.1-FFD447)
 ![Supabase](https://img.shields.io/badge/Supabase-RLS%20%2B%20Edge%20Functions-3ECF8E?logo=supabase&logoColor=white)
+![Android](https://img.shields.io/badge/Android-API%2026%E2%80%9335-3DDC84?logo=android&logoColor=white)
+![Languages](https://img.shields.io/badge/i18n-EN%20%C2%B7%20ES%20%C2%B7%20CA-B4A0FF)
 
-> **Portfolio Repository Notice:** This repository is a clean, sanitized portfolio snapshot of Daynu with zero production credentials, user data, or internal operational history. The Android core compiles and passes its test suite completely offline without any backend or secrets. See [`LICENSE`](LICENSE) for evaluation terms.
+[![Android CI](https://github.com/oscarmatasegura/daynu-android/actions/workflows/android.yml/badge.svg)](https://github.com/oscarmatasegura/daynu-android/actions/workflows/android.yml)
+[![Web CI](https://github.com/oscarmatasegura/daynu-android/actions/workflows/web.yml/badge.svg)](https://github.com/oscarmatasegura/daynu-android/actions/workflows/web.yml)
+[![Secret Scan](https://github.com/oscarmatasegura/daynu-android/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/oscarmatasegura/daynu-android/actions/workflows/secret-scan.yml)
+
+</div>
 
 ---
 
-## Product Demo (28s · Music Only)
+## At a Glance
 
-- **[Watch `daynu-demo-16x9-en.mp4`](docs/media/daynu-demo-16x9-en.mp4)** (`1920×1080`, 30 fps, 3.03 MB, H.264/AAC) — calm, music-only walkthrough captured in English covering the 4:00 AM logical day cut-off, photo-documented streaks, flexible weekly/monthly goals, and the privacy-first Android home widget.
+| | |
+| --- | --- |
+| **Role & Ownership** | **Solo end-to-end product** — native Android client, PostgreSQL/RLS backend, Deno Edge Functions, and trilingual companion site ([daynu.app](https://daynu.app)) |
+| **Product Pillars** | Custom logical day cut-off (up to `4:00 AM`) · guilt-free skippable routines · honest photo-documented streaks · per-widget privacy mode · optional private friend circle & shared goals |
+| **Codebase & Verification** | `53` Kotlin source files · `18` Android test suites (`84` JUnit/Robolectric tests) · `8` exported Room schemas (`v1–v8`) · `23` PostgreSQL migrations · `12` pgTAP RLS suites · `3` Python concurrency smoke suites |
+| **Privacy & Security** | 100% offline core · zero ads or trackers · deny-by-default RLS · server-side EXIF/GPS stripping · Android Keystore encrypted sessions · automated Gitleaks CI |
 
 ---
 
-## Screenshots
+## Product Demo
+
+<div align="center">
+
+[![Watch the 28-second Daynu product demo](docs/media/demo-poster.png)](docs/media/daynu-demo-16x9-en.mp4)
+
+*`28s · 1920×1080 · 30 fps · Lo-fi soundtrack · 100% English live Android capture`*  
+Click the preview above (or [**open `daynu-demo-16x9-en.mp4` directly**](docs/media/daynu-demo-16x9-en.mp4)) to see the 4:00 AM cut-off, photo-sealed streak, calendar story, weekly/monthly goals, and privacy-first home widget in action.
+
+</div>
+
+---
+
+## App Tour
 
 *All screenshots use synthetic demo data.*
 
-| Today & Custom Day Cut-Off | Privacy-First Home Widget | Weekly, Monthly & Shared Goals |
+| **Today & Custom Cut-Off** | **Privacy-First Home Widget** | **Weekly, Monthly & Shared Goals** |
 | :---: | :---: | :---: |
 | ![Today screen](docs/media/01_today.png) | ![Widget screen](docs/media/02_widget.png) | ![Goals screen](docs/media/03_goals.png) |
+| Finish at 2:18 AM and it still counts as today — plus gentle, skippable routines. | Complete tasks from the launcher or hide sensitive titles with one tap. | Quantitative progress (`−1` / `+1`), scheduled periods, and optional shared goals. |
 
-| Photo Memories & Calendar | Nu Avatar Vector Editor | Private Profile & Offline-First |
+| **Photo Memories & Story** | **Nu Avatar Vector Editor** | **Private Profile & Offline-First** |
 | :---: | :---: | :---: |
 | ![Memories screen](docs/media/04_memories.png) | ![Nu Avatar editor](docs/media/05_avatar.png) | ![Privacy and profile](docs/media/06_privacy.png) |
+| Monthly calendar, curated highlights, and honest historical corrections. | Procedural vector character renderer built directly on Compose `Canvas`. | Use with zero account, keep local ZIP v8 backups, or opt into private cloud sync. |
 
 ---
 
-## What Daynu Does
+## Engineering Highlights
 
-- **Custom Logical Day Cut-Off (`Today`):** Set when your day starts (e.g., `04:00 AM`). Finishing a goal at `02:15 AM` still counts as today without breaking your rhythm.
-- **Gentle Skippable Routines (`Habituales`):** Recurring habits that can be skipped on rest days with no guilt, no backlog, and no retroactive penalty.
-- **Honest Photo-Documented Streaks:** Activity days, photo memories, and the documented streak are tracked independently. A documented streak day requires completing a daily goal and attaching a photo within the same logical day interval.
-- **Weekly, Monthly & Shared Goals (`Goals`):** Track quantitative progress (`−1` / `+1`), schedule upcoming periods, attach period memories, and collaborate on shared goals with accepted friends.
-- **Story & Calendar (`Profile`):** Monthly timeline of days and periodic goals, explicit historical corrections (*"Done"*, *"Not done"*, *"Cancelled"*), and up to three curated highlights per month.
-- **Nu Avatar:** Fully procedural vector avatar editor rendered directly on Compose `Canvas` (skin tones, hairstyles, face shapes, clothes, accessories, and presets).
-- **Interactive Glance Widget:** Shows today's sun and progress right on the launcher with per-instance privacy mode (hide goal titles with one tap) and `ViewFlipper` rotation for pending goals.
-- **Optional Private Social & Sync:** Connect only via accepted friend invitations (no public algorithmic feed), share selected achievements, chat privately, and opt into cross-device private cloud sync or manual ZIP v8 backups.
+Key engineering decisions you can inspect directly in the source tree:
+
+1. **Logical Day Engine & DST Safety** — [`Calendar.kt`](app/src/main/java/app/daynu/data/Calendar.kt) · [`CalendarTest.kt`](app/src/test/java/app/daynu/CalendarTest.kt)  
+   Days are stored as absolute instant intervals `[start, end)` anchored to the user's reference timezone captured on first launch. Changing the cut-off time only affects future days—never retroactively rewriting history. DST spring-forward gaps snap to the transition instant, fall-back overlaps select the first offset, and `latestDay` guards against backwards clock changes.
+
+2. **Honest Photo-Documented Streaks** — [`Documentation.kt`](app/src/main/java/app/daynu/data/Documentation.kt) · [`DocumentationTest.kt`](app/src/test/java/app/daynu/data/DocumentationTest.kt)  
+   Activity days, photo memories, and the documented streak are strictly separated contracts. Explicit past-day corrections (*Done*, *Not done*, *Cancelled*) never fabricate completion timestamps or inflate streaks, and late photos remain preserved as memories without backdating streak eligibility.
+
+3. **Per-Account Space Isolation, ZIP v8 Backups & Offline-First Sync** — [`AccountSpaces.kt`](app/src/main/java/app/daynu/data/AccountSpaces.kt) · [`Archive.kt`](app/src/main/java/app/daynu/data/Archive.kt) · [`CloudSyncEngine.kt`](app/src/main/java/app/daynu/sync/CloudSyncEngine.kt)  
+   Signed-out data lives in `daynu.db` while every authenticated account receives an isolated Room database, photo directory, and reminder store (`daynu_acct_<uuid>.db`). Signing out returns cleanly to the local space without deleting either dataset. ZIP v8 archives validate CRCs, remain backwards-compatible with v1–v7 backups, and restore cleanly into empty installs.
+
+4. **Privacy-First Interactive Home-Screen Widget** — [`DaynuWidget.kt`](app/src/main/java/app/daynu/widget/DaynuWidget.kt)  
+   Built with Jetpack Glance and native `ViewFlipper` rotation for pending goals. Per-instance privacy settings let sensitive titles stay hidden on one widget while visible on another. Every tap from the launcher re-validates logical date, goal ID, revision, state, and privacy setting inside a transaction before writing.
+
+5. **Deny-by-Default Social Backend & Server-Side EXIF Stripping** — [`daynu-social/index.ts`](supabase/functions/daynu-social/index.ts) · [`daynu-social-push/dispatch.ts`](supabase/functions/daynu-social-push/dispatch.ts) · [`supabase/migrations/`](supabase/migrations/)  
+   All social tables deny direct client access by default and expose narrow RPCs backed by Row-Level Security (RLS). Uploaded JPEGs pass through the `daynu-social` Edge Function, which decodes raw pixels and re-encodes both full photo and thumbnail—**discarding all EXIF and GPS metadata** before storing them in a private bucket. Python smoke tests validate idempotent cheers, unfriend/block races, and optimistic version checks on shared goals.
 
 ---
 
@@ -70,7 +105,7 @@ flowchart LR
 
     subgraph Backend["Optional Backend (supabase/) — Deny-by-Default"]
         AUTH["Supabase Auth\n(OTP · Password · Google)"]
-        PG[("PostgreSQL + RLS\n(22 SQL Migrations)")]
+        PG[("PostgreSQL + RLS\n(23 SQL Migrations)")]
         EDGE["Edge Function: daynu-social\n(JPEG Re-encode & EXIF Strip)"]
         PUSH["Edge Function: daynu-social-push\n(FCM HTTP v1 Dispatch)"]
         PG --- AUTH
@@ -87,7 +122,8 @@ flowchart LR
     PUSH -. "Data-only Push" .-> WORK
 ```
 
-### Repository Map
+<details>
+<summary><strong>Explore repository map</strong></summary>
 
 | Path | Description |
 | --- | --- |
@@ -99,87 +135,56 @@ flowchart LR
 | `app/src/main/java/app/daynu/sync/` | Offline-first private cloud sync engine and conflict handling |
 | `app/schemas/` | Exported Room database schemas (`1.json` through `8.json`) for deterministic migration verification |
 | `app/src/test/` | 84 JUnit & Robolectric unit/regression tests covering DST, streaks, migrations, archives, social & sync |
-| `supabase/migrations/` | 22 PostgreSQL migrations with strict Row-Level Security (RLS) and RPC-based mutation contracts |
+| `supabase/migrations/` | 23 PostgreSQL migrations with strict Row-Level Security (RLS) and RPC-based mutation contracts |
 | `supabase/functions/` | Deno Edge Functions for server-side EXIF-stripping media handling and FCM push dispatch |
-| `supabase/tests/` | pgTAP database security tests + Python end-to-end concurrency & race-condition smoke tests |
+| `supabase/tests/` | 12 pgTAP database security tests + 3 Python end-to-end concurrency & race-condition smoke tests |
 | `site/` | Zero-dependency trilingual static site powering [daynu.app](https://daynu.app) |
+
+</details>
 
 Deep dive: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 
 ---
 
-## Engineering Decisions & Solved Challenges
+## Run Locally
 
-1. **Logical Day Boundaries & DST Safety (`Calendar.kt`)**  
-   Days are represented as absolute instant intervals `[start, end)` anchored to the user's reference timezone captured on first launch. Changing the cut-off time only affects future days—never retroactively rewriting history. DST spring-forward gaps snap to the transition instant; fall-back overlaps pick the first offset; `latestDay` guards against backwards clock changes.
+The Android app compiles and passes all **84 unit & Robolectric tests completely offline** — no backend, accounts, or secrets required.
 
-2. **Honest Photo-Documented Streaks (`Documentation.kt`)**  
-   Activity, photo memories, and the documented streak are intentionally separate metrics. Historical corrections (`Done`, `Not done`, `Cancelled`) never fabricate completion timestamps or inflate streaks. Late photos remain attached to their intended day as memories without backdating streak eligibility.
-
-3. **Per-Account Local Space Isolation & Backwards-Compatible Backups (`AccountSpaces.kt`, `Archive.kt`)**  
-   Local (signed-out) data lives in `daynu.db` while each authenticated account gets an isolated database, photo directory, and reminder store (`daynu_acct_<uuid>.db`). Signing out returns cleanly to the local space without deleting either dataset. ZIP v8 archives validate CRCs, remain backwards-compatible with v1–v7 backups, and restore cleanly into empty installs.
-
-4. **Privacy-First Interactive Home-Screen Widget (`DaynuWidget.kt`)**  
-   Glance renders from Room with per-instance privacy settings so sensitive goal titles can be hidden on one widget instance while remaining visible on another. Tapping to complete a goal from the launcher re-validates logical date, goal ID, revision number, completion state, and privacy setting inside a transaction before writing.
-
-5. **Deny-by-Default Social Backend & Server-Side EXIF Stripping (`supabase/`)**  
-   All social tables deny direct client access by default and expose narrow RPCs backed by RLS. Uploaded JPEGs pass through the `daynu-social` Edge Function, which decodes raw pixels and re-encodes both the photo and thumbnail—**discarding all EXIF and GPS metadata** before storing them in a private bucket. Concurrency smoke tests verify idempotent cheers, unfriend/block races, and optimistic version checks on shared goals.
-
----
-
-## Build & Run Locally (Independent of Production)
-
-### Prerequisites
-- **JDK 17**
-- **Android SDK Platform 35** & **Build Tools 35.0.0**
-- Optional (for local backend only): **Docker Desktop**, **Node.js 24**, **Python 3**
-
-### 1. Android App (Offline — No Backend or Secrets Required)
+**Prerequisites:** JDK 17 · Android SDK Platform 35 · Build Tools 35.0.0
 
 ```bash
-# Option A: set ANDROID_HOME, or copy local.properties.example -> local.properties
+# Set ANDROID_HOME (or copy local.properties.example -> local.properties)
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-On Windows PowerShell, use `.\gradlew.bat`. The debug APK is output to `app/build/outputs/apk/debug/app-debug.apk`.
+*On Windows PowerShell, use `.\gradlew.bat`. Debug APK output: `app/build/outputs/apk/debug/app-debug.apk`.*
 
-### 2. Optional Local Supabase Backend
+<details>
+<summary><strong>Optional: local Supabase stack & static site checks</strong></summary>
 
-Copy the placeholder templates (never commit real secrets):
-- `gradle-dev.properties.example` → store values in `~/.gradle/gradle.properties` or pass `-P` flags
-- `supabase/.env.example` → `supabase/.env`
-- `google-services.json.example` → keep outside Git
+Copy placeholder templates (never commit real secrets): `gradle-dev.properties.example`, `supabase/.env.example`, `google-services.json.example`.
 
 ```bash
+# Local Supabase backend (requires Docker Desktop & Python 3)
 npx --yes supabase@3.4.0 start
 npx --yes supabase@3.4.0 test db
 python supabase/tests/social_smoke.py --open-registration
 python supabase/tests/shared_goals_smoke.py
-```
 
-### 3. Optional Static Site Check
-
-```bash
+# Static companion site check (requires Node.js 24)
 node --check site/app.js
 npx --yes wrangler@4.171.0 pages dev site --port 8794 --ip 127.0.0.1 --compatibility-date 2026-12-01
 node scripts/test-site.mjs http://127.0.0.1:8794
 ```
 
-Full setup instructions: [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md)
+</details>
+
+Full setup guide: [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md)
 
 ---
 
-## Quality, Testing & Security
+## Portfolio Notice & License
 
-- **Android CI (`.github/workflows/android.yml`):** builds debug APK, runs all **84 unit & Robolectric tests**, and enforces `lintDebug`.
-- **Web CI (`.github/workflows/web.yml`):** syntax checks + local `wrangler pages dev` route/header/locale verification (no production deploy job).
-- **Secret Scanning (`.github/workflows/secret-scan.yml`):** runs Gitleaks `8.30.1` against both the working tree and full Git history using [`.gitleaks.toml`](.gitleaks.toml).
-- **Optional Local Pre-Commit Hook:** [`scripts/pre-commit-secrets.sh`](scripts/pre-commit-secrets.sh).
-- **Zero Embedded Secrets:** Production credentials, signing keystores, Firebase configs, and real user data are excluded from this repository.
-
----
-
-## License & Notices
-
-- Original source code & brand assets: **All Rights Reserved** — see [`LICENSE`](LICENSE).
-- Open-source fonts (`Nunito Sans`, `Fraunces`) and third-party dependencies: see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- **Sanitized Portfolio Snapshot:** Contains zero production credentials, signing keystores, Firebase configs, real user data, or internal operational history. Continuously verified by automated **Gitleaks** secret scanning ([`.github/workflows/secret-scan.yml`](.github/workflows/secret-scan.yml)).
+- **License:** Original source code & brand assets — **All Rights Reserved** ([`LICENSE`](LICENSE)). Open-source fonts (`Nunito Sans`, `Fraunces`), dependencies, and demo music (*Sleepy Cat*, Mixkit) — see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- **Live Product:** [daynu.app](https://daynu.app)
