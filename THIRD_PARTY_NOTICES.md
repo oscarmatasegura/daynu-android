@@ -36,3 +36,9 @@ This repository includes or depends on the following third-party software and as
 | Library | License |
 | --- | --- |
 | `jpeg-js` (`npm:jpeg-js@0.4.4`) | BSD-3-Clause |
+
+## Demo Video Music (`docs/media/daynu-demo-16x9-en.mp4`)
+
+| Track | Source | License |
+| --- | --- | --- |
+| *Serene View* (edited to 28 s) | [Mixkit Free Stock Music](https://mixkit.co/free-stock-music/chillout/) | Mixkit Stock Music Free License |
