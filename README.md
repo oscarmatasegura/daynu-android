@@ -39,7 +39,7 @@ A privacy-first, offline-first **native Android app** that turns daily goals int
 
 <div align="center">
 
-[![Watch the Daynu product demo](docs/media/demo-poster.png)](https://github.com/oscarmatasegura/daynu-android/raw/main/docs/media/daynu-demo-16x9-en.mp4)
+https://github.com/user-attachments/assets/1e8654c9-9e55-4a8b-9be2-699ee5396740
 
 *Real Android capture · Turn sound on*  
 4:00 AM cut-off, photo-sealed streaks, calendar story, weekly/monthly goals, and the privacy-first home widget.
