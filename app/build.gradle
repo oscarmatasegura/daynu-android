@@ -15,8 +15,8 @@ android {
         applicationId 'app.daynu'
         minSdk 26
         targetSdk 35
-        versionCode(isSocialQa ? 18 : 25)
-        versionName(isSocialQa ? '0.10.0' : '0.12.5')
+        versionCode(isSocialQa ? 18 : 26)
+        versionName(isSocialQa ? '0.10.0' : '0.13.0')
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         def firebasePath = providers.gradleProperty('daynuFirebaseConfig').orNull
         if (firebasePath) {
